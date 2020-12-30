@@ -1,3 +1,1 @@
-Welcome to the python-jamf wiki!
-
-This is a test.
+Welcome to the python-jamf wiki! Start at the [Introduction](./Introduction)
