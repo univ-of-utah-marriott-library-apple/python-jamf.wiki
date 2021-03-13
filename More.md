@@ -39,7 +39,6 @@ Proceed (y/n)?
 
 ```
 
-HI
 Enter "y" and python-jamf will be removed.
 
 If downloaded via other means you will have to find the package and delete it from there. To find where an older python-jamf version is hiding, look below in the troubleshooting section.
