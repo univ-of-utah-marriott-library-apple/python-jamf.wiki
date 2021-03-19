@@ -98,7 +98,7 @@ First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-
 
 Or you can use the [JSSImporter/python-jss configuration](https://github.com/jssimporter/python-jss/wiki/Configuration).
 
-If you don't want to do either of these methods, this script will also look for /Library/Preferences/com.jamfsoftware.jamf.plist and grab the server from there and just ask for username and password.
+If you don't want to do either of these methods, this script will also look for /Library/Preferences/com.jamfsoftware.jamf.plist or ~/Library/Preferences/com.jamfsoftware.jamf.plist and grab the server from there and just ask for username and password.
 
 Or you can specify it in code. By specifying any of the connection settings in code, the config file will be ignored. You either have to specify hostname, username, and password, or you have to pass in promt=True to get it to prompt if you don't specify one of the required parameters (hostname, username, password).
 
