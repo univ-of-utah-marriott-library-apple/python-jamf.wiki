@@ -6,13 +6,13 @@ The Classic API supports Basic Authentication and uses the standard User Account
 
 See the [Classic API Overview](https://www.jamf.com/developers/apis/classic/overview/) documentation for more details.
 
-At JNUC 2016, Jamf announced the [Jamf Pro Universal API](https://www.jamf.com/developers/apis/jamf-pro/overview/) (aka Jamf Pro API). This API is the underlying framework that Jamf Pro uses to display information in much of its web interface. Longterm, Jamf Pro API is supposed to meet and exceed the functionality of the Classic API. But, due to the expansive Classic API framework currently in place, this project will take some time. So, the *python-jamf** module integrates the classic API as the Universal API is lacking in features and supported that is needed, but plan on integrating support for the new Universal API when it features and functionality meet the project requirements.
+At JNUC 2016, Jamf announced the [Jamf Pro Universal API](https://www.jamf.com/developers/apis/jamf-pro/overview/) (aka Jamf Pro API). This API is the underlying framework that Jamf Pro uses to display information in much of its web interface. In the longterm, the Jamf Pro API is supposed to meet and exceed the functionality of the Classic API. But, due to the expansive Classic API framework currently in place, the Jamf Pro API project will take some time according to jamf. So, the **python-jamf** module currently integrates the Classic API as the Jamf Pro API is lacking in features and supported that is needed, but we will plan on integrating support for the new Jamf Pro API when it features and functionality meet the **python-jamf** requirements.
 
 The **python-jamf** API class doesn't hide anything from you. It handles the URL requests, authentication, and converts between [XML](https://en.wikipedia.org/wiki/XML)/[JSON](https://en.wikipedia.org/wiki/JSON) to Python dictionaries/lists.
 
 The **python-jamf** module also provides undocumented access to Jamf Admin functionality used for uploading items to Jamf Distribution Points.
 
-Currently **python-jamf** supports 56 Jamf records (e.g. Buildings, Categories, Computers, OSXConfigurationProfiles, Policies).
+Currently, **python-jamf** supports 56 Jamf records (e.g. Buildings, Categories, Computers, OSXConfigurationProfiles, Policies).
 
 Each record is a Python object, but they are generic. Objects do not have member variables for Jamf data. All Jamf Pro data is stored as a Python dictionary that is accessed with the data() method. Lists of records and individual records use the same object type as well. So all class names are plural, regardless if they represent a list of objects or one object.
 
