@@ -6,7 +6,7 @@
 
 ### Python
 
-The **python-jamf** module requires python3, [keyring](https://github.com/jaraco/keyring) and requests libraries, but if you **python-jamf** module using `PIP` it will install the requirements.
+The **python-jamf** module requires python3, [keyring](https://github.com/jaraco/keyring), and requests libraries, but if you **python-jamf** module using `PIP` it will install these requirements.
 
 To improve security with storing credentials used with the **python-jamf** module, we have deprecated the use of a property list file for storing configuration information and have migrated to use the Python keyring library provides an easy way to access the system keyring service from python. It can be used with the macOS Keychain and Linux KWallet.
 
@@ -31,16 +31,21 @@ In the past, Apple has always pre-installed Python 2 with macOS. And still does 
 
 You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homerew](https://brew.sh/).
 
+#### Homebrew
+
 For example, this is how you install python3 with Homebrew.
 
 ```bash
 brew install python3
 ```
+#### Install Globally
 To install python-jamf globally:
 
 ```bash
 sudo pip3 install python-jamf
 ```
+
+#### Install for Current User
 
 To install it locally for the current user:
 
