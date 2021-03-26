@@ -35,7 +35,7 @@ Uninstalling python-jamf-0.4.7:
     /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/jamf/*
     /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/python_jamf-0.4.7.dist-info/*
     /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/tests/*
-Proceed (y/n)? 
+Proceed (y/n)?
 
 ```
 
@@ -50,7 +50,7 @@ Having errors with different elements of python-jamf. Here are some common error
 
 ### Which python-jamf is Python using?
 
-With Python having different locations where site-packages can be stored, it can be a difficult to make sure that it is using the correct version. Python-jamf is located in one of the site-package directories. To find the location we have to look at how Python uses site-packages. Python has a hierarchical list of directories it checks for the library. 
+With Python having different locations where site-packages can be stored, it can be a difficult to make sure that it is using the correct version. Python-jamf is located in one of the site-package directories. To find the location we have to look at how Python uses site-packages. Python has a hierarchical list of directories it checks for the library.
 The list can be found by using Python's site command.
  ```bash
 python3 -m site
@@ -58,7 +58,7 @@ python3 -m site
 ```
 This produces the list of site-package directories Python checks.
  ```bash
-% python3 -m site                                               
+% python3 -m site
 sys.path = [
     '/Users/topher/Documents/GitHub/jctl',
     '/Library/Frameworks/Python.framework/Versions/3.8/lib/python38.zip',
@@ -72,7 +72,7 @@ USER_SITE: '/Users/topher/Library/Python/3.8/lib/python/site-packages' (exists)
 ENABLE_USER_SITE: True
 
 ```
-The top directory in the list is the first place that Python tries to find the particular site-package. Perform a list on the directory and see if you find "jamf" or "python-jamf" there. "jamf" was the old name that was installed pre-0.4.0. Continue down the list until you have reached where pip has installed python-jamf for you. 
+The top directory in the list is the first place that Python tries to find the particular site-package. Perform a list on the directory and see if you find "jamf" or "python-jamf" there. "jamf" was the old name that was installed pre-0.4.0. Continue down the list until you have reached where pip has installed python-jamf for you.
 
 To figure out where pip has installed python-jamf for you, use this command:
  ```bash
@@ -91,7 +91,7 @@ Author-email: mlib-its-mac@lists.utah.edu
 License: UNKNOWN
 Location: /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages
 Requires: requests
-Required-by: 
+Required-by:
 ```
 By the time that you have reached the pip installed directory, the other python-jamf should have been discovered.
 
@@ -102,3 +102,5 @@ By the time that you have reached the pip installed directory, the other python-
 - James Reynolds
 - Topher Nadauld
 - Tony Williams
+- O'Ryan Hampton
+- Richard Glaser
