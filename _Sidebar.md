@@ -1,4 +1,4 @@
-- [Introduction](./wiki)
+- [Introduction](./Introduction)
 - [Requirements](./Requirements)
   - [Installation](./Requirements#Installation)
   - [Test Your Install](./Requirements#TestYourInstall)
