@@ -1,8 +1,18 @@
 ## Requirements
 
-This utility has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
+### Supported Operating Systems
 
-The python-jamf project requires python3. Please make sure you have that by running the following command.
+**python-jamf** has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
+
+### Python
+
+The **python-jamf** module requires python3, [keyring](https://github.com/jaraco/keyring) and requests libraries, but if you **python-jamf** module using `PIP` it will install the requirements.
+
+To improve security with storing credentials used with the **python-jamf** module, we have deprecated the use of a property list file for storing configuration information and have migrated to use the Python keyring library provides an easy way to access the system keyring service from python. It can be used with the macOS Keychain and Linux KWallet.
+
+#### Verify Version
+
+Please make sure you have that by running the following command.
 
 ```bash
 python --version
@@ -14,14 +24,18 @@ or
 python3 --version
 ```
 
-macOS does not include python3. You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homerew](https://brew.sh/). For example, this is how you install python3 with Homebrew.
+<a name="Installation"></a>
+### Installation
+
+In the past, Apple has always pre-installed Python 2 with macOS. And still does so in macOS 10.15 Catalina, but with the announcement of Catalina, Apple also announced that in a “future version of macOS” there will be no pre-installed Python of any version. macOS does not include python3 and has never had it pre-installed by Apple.
+
+You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homerew](https://brew.sh/).
+
+For example, this is how you install python3 with Homebrew.
 
 ```bash
 brew install python3
 ```
-<a name="Installation"></a>
-## Installation
-
 To install python-jamf globally:
 
 ```bash
@@ -34,9 +48,9 @@ To install it locally for the current user:
 pip3 install python-jamf --user
 ```
 
-If you have /usr/local/bin/plistlib.py make sure it is the python 3 version.
+If you have `/usr/local/bin/plistlib.py` make sure it is the python 3 version.
 
-If you don't want to install python-jamf globally you will also need to install requests first.
+If you don't want to install **python-jamf** globally you will also need to install requests first.
 
 ```bash
 pip3 install requests
@@ -52,14 +66,14 @@ To test your install, start python3's REPL.
 python3
 ```
 
-Create an api.
+Create an api
 
 ```python
 import jamf
 api = jamf.API()
 ```
 
-Enter your credentials (it is only interactive if you don't have a config file--see below).
+Enter your credentials, note it is only interactive if you don't have a config file--see below:
 
 	Hostname (don't forget https:// and :8443): https://example.com:8443
 	username: james
@@ -72,7 +86,7 @@ from pprint import pprint
 pprint(api.get('accounts'))
 ```
 
-You should see something like this.
+You should see some output like this.
 
 	{'accounts': {'groups': None,
 				'users': {'user': [{'id': '2', 'name': 'james'},
@@ -90,17 +104,21 @@ pprint(api.get('categories'))
 You can view all of the things you can query by going to this url on your jamf server. https://example.com:8443/api/
 
 <a name="Config"></a>
-## Config file
+## Configuration File
 
-The config file can be setup several ways.
+The configuration file can be setup several ways.
 
-First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl) and run the setconfig.py script. Please see that project for instructions.
+### jctl
+
+First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl) and run the `setconfig.py` script. Please see that project for instructions.
+
+### python-jss
 
 Or you can use the [JSSImporter/python-jss configuration](https://github.com/jssimporter/python-jss/wiki/Configuration).
 
-If you don't want to do either of these methods, this script will also look for /Library/Preferences/com.jamfsoftware.jamf.plist or ~/Library/Preferences/com.jamfsoftware.jamf.plist and grab the server from there and just ask for username and password.
+If you don't want to do either of these methods, this script will also look for `/Library/Preferences/com.jamfsoftware.jamf.plist` or `~/Library/Preferences/com.jamfsoftware.jamf.plist` and get the Jamf Pro server from that property list files and just ask for a username and password.
 
-Or you can specify it in code. By specifying any of the connection settings in code, the config file will be ignored. You either have to specify hostname, username, and password, or you have to pass in promt=True to get it to prompt if you don't specify one of the required parameters (hostname, username, password).
+Or you can specify it in code. By specifying any of the connection settings in code, the configuration file will be ignored. You either have to specify hostname, username, and password, or you have to pass in promt=True to get it to prompt if you don't specify one of the required parameters (hostname, username, password).
 
 ```bash
 python3
@@ -120,4 +138,4 @@ import jamf
 api = jamf.API(hostname='https://example.com:8443', username='james', prompt=True)
 ```
 
-Note, on Linux, the config file is stored as a plist file at ~/.edu.utah.mlib.jamfutil.plist
+Note, on Linux, the configuration file is stored as a plist file at `~/.edu.utah.mlib.jamfutil.plist`.
