@@ -2,13 +2,13 @@
 
 ### Supported Operating Systems
 
-**python-jamf** has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
+The `python-jamf` module has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
 
 ### Python
 
-The **python-jamf** module requires python3, [keyring](https://github.com/jaraco/keyring), and requests libraries, but if you **python-jamf** module using `PIP` it will install these requirements.
+The `python-jamf` module requires python3, [keyring](https://github.com/jaraco/keyring), and requests libraries, but if you `python-jamf` module using `PIP` it will install these requirements.
 
-To improve security with storing credentials used with the **python-jamf** module, we have deprecated the use of a property list file for storing configuration information and have migrated to use the Python keyring library provides an easy way to access the system keyring service from python. It can be used with the macOS Keychain and Linux KWallet.
+To improve security with storing credentials used with the `python-jamf` module, we have deprecated the use of a property list file for storing configuration information and have migrated to use the Python keyring library provides an easy way to access the system keyring service from python. It can be used with the macOS Keychain and Linux KWallet.
 
 #### Verify Version
 
@@ -55,7 +55,7 @@ pip3 install python-jamf --user
 
 If you have `/usr/local/bin/plistlib.py` make sure it is the python 3 version.
 
-If you don't want to install **python-jamf** globally you will also need to install requests first.
+If you don't want to install `python-jamf` globally you will also need to install requests first.
 
 ```bash
 pip3 install requests
@@ -64,7 +64,9 @@ pip3 install python-jamf
 
 ## Create an API User
 
-To use **python-jamf** you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user named that describes it purpose, something like "python-jamf" or "jctl"", which you can do in the Jamf Pro administrative web interface in **Settings > System Settings > Jamf Pro User Accounts and Groups**.
+To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user named that describes it purpose, something like "python-jamf" or "jctl"", which you can do in the Jamf Pro administrative web interface in
+
+**Settings > System Settings > Jamf Pro User Accounts and Groups**
 
 
 <a name="TestYourInstall"></a>
