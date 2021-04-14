@@ -147,12 +147,12 @@ This specifies all of the credentials
 
 ```python
 import jamf
-api = jamf.API(hostname='https://example.com:8443', username='james', password='secret')
+api = jamf.API(hostname='https://my.jamf.server:8443', username='account_name', password='secret')
 ```
 
 Or to prompt for the password, use this.
 
 ```python
 import jamf
-api = jamf.API(hostname='https://example.com:8443', username='james', prompt=True)
+api = jamf.API(hostname='https://my.jamf.server:8443', username='account_name', prompt=True)
 ```
