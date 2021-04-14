@@ -122,7 +122,7 @@ pprint(api.get('categories'))
 
 You can view all of the things you can query by going to this url on your jamf server. https://my.jamf.server:8443/api/
 
-<a name="Config"></a>
+<a name="KeychainLoginItem"></a>
 ## Keychain Login Item
 
 The Keychain login item contains configuration details for your Jamf Pro server like URL, API user account name and password. It can be setup several ways.
