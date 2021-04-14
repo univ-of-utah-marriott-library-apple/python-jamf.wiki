@@ -10,6 +10,8 @@ The `python-jamf` module requires python3, [keyring](https://github.com/jaraco/k
 
 To improve security with storing credentials used with the `python-jamf` module, we have deprecated the use of a property list file for storing configuration information and have migrated to use the Python keyring library provides an easy way to access the system keyring service from python. It can be used with the macOS Keychain and Linux KWallet.
 
+[[images/keychain_item_attributes_example.png]]
+
 #### Verify Version
 
 Please make sure you have that by running the following command.
