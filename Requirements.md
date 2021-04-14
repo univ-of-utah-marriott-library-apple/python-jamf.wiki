@@ -68,6 +68,7 @@ To use `python-jamf` you'll need to create a service account that will interact 
 
 **Settings > System Settings > Jamf Pro User Accounts and Groups**
 
+[[images/jamf_pro-user_accounts_and_groups_example.png]]
 
 <a name="TestYourInstall"></a>
 ## Test Your Install
