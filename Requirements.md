@@ -14,7 +14,7 @@ To improve security with storing credentials used with the `python-jamf` module,
 
 #### Verify Version
 
-Please make sure you have that by running the following command.
+Please make sure you have python3 running using one of the following commands:
 
 ```bash
 python --version
@@ -29,7 +29,7 @@ python3 --version
 <a name="Installation"></a>
 ### Installation
 
-In the past, Apple has always pre-installed Python 2 with macOS. And still does so in macOS 10.15 Catalina, but with the announcement of Catalina, Apple also announced that in a “future version of macOS” there will be no pre-installed Python of any version. macOS does not include python3 and has never had it pre-installed by Apple.
+In the past, Apple has always pre-installed Python 2 with macOS. And still did come with the release of macOS 10.15 Catalina, but with the announcement of macOS Catalina, Apple also announced that in a “future version of macOS” there will be no pre-installed version of python. Currently, macOS does not include python3 and has never had it pre-installed by Apple.
 
 You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homerew](https://brew.sh/).
 
