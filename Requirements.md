@@ -10,7 +10,7 @@ The `python-jamf` module requires python3, [keyring](https://github.com/jaraco/k
 
 To improve security with storing credentials used with the `python-jamf` module, we have deprecated the use of a property list file for storing configuration information and have migrated to use the Python keyring library provides an easy way to access the system keyring service from python. It can be used with the macOS Keychain and Linux KWallet.
 
-A keychain is an encrypted container that securely stores your account names and passwords for your Mac, apps, servers, and websites, and confidential information, such as credit card numbers or bank account PIN numbers. In reference to `python-jamf` module it will securely store your Jamf Pro server URL, API user account name and password.
+A keychain is an encrypted container that securely stores your account names and passwords for your Mac, apps, servers, and websites, and confidential information, such as credit card numbers or bank account PIN numbers. In reference to `python-jamf` module it will securely store your Jamf Pro server URL, API user account name and password on the Mac system you are using the module.
 
 [[images/keychain_item_attributes_example.png]]
 
