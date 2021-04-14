@@ -121,9 +121,9 @@ pprint(api.get('categories'))
 You can view all of the things you can query by going to this url on your jamf server. https://my.jamf.server:8443/api/
 
 <a name="Config"></a>
-## Configuration File
+## Keychain Login Item
 
-The configuration file can be setup several ways.
+The Keychain login item contains configuration details for your Jamf Pro server like URL, API user account name and password. It can be setup several ways.
 
 ### jctl
 
@@ -132,8 +132,6 @@ First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-
 ### python-jss
 
 Or you can use the [JSSImporter/python-jss configuration](https://github.com/jssimporter/python-jss/wiki/Configuration).
-
-If you don't want to do either of these methods, this script will also look for `/Library/Preferences/com.jamfsoftware.jamf.plist` or `~/Library/Preferences/com.jamfsoftware.jamf.plist` and get the Jamf Pro server from that property list files and just ask for a username and password.
 
 Or you can specify it in code. By specifying any of the connection settings in code, the configuration file will be ignored. You either have to specify hostname, username, and password, or you have to pass in promt=True to get it to prompt if you don't specify one of the required parameters (hostname, username, password).
 
@@ -154,5 +152,3 @@ Or to prompt for the password, use this.
 import jamf
 api = jamf.API(hostname='https://example.com:8443', username='james', prompt=True)
 ```
-
-Note, on Linux, the configuration file is stored as a plist file at `~/.edu.utah.mlib.jamfutil.plist`.
