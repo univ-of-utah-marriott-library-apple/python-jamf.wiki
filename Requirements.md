@@ -135,7 +135,7 @@ First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-
 
 Or you can use the [JSSImporter/python-jss configuration](https://github.com/jssimporter/python-jss/wiki/Configuration).
 
-Or you can specify it in code. By specifying any of the connection settings in code, the configuration file will be ignored. You either have to specify hostname, username, and password, or you have to pass in promt=True to get it to prompt if you don't specify one of the required parameters (hostname, username, password).
+Or you can specify it in code. You either have to specify hostname, username, and password, or you have to pass in promt=True to get it to prompt if you don't specify one of the required parameters (hostname, username, password).
 
 ```bash
 python3
