@@ -16,9 +16,7 @@ To improve security with storing credentials used with the `python-jamf` module,
 
 Please make sure you have python3 running using one of the following commands:
 
-```bash
-python --version
-```
+| `python --version` |
 
 or
 
