@@ -4,7 +4,7 @@
 - [Requirements](./Requirements)
   - [Installation](./Requirements#Installation)
   - [Test Your Install](./Requirements#TestYourInstall)
-  - [Config File](./Requirements#Config)
+  - [Keychain Login Item](./Requirements#KeychainLoginItem)
 - [Using The API](./Using-The-Api)
   - [Getting Data](./Using-The-Api#GettingData)
   - [Posting Data](./Using-The-Api#PostingData)
