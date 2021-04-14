@@ -31,7 +31,7 @@ python3 --version
 
 In the past, Apple has always pre-installed Python 2 with macOS. And still did come with the release of macOS 10.15 Catalina, but with the announcement of macOS Catalina, Apple also announced that in a “future version of macOS” there will be no pre-installed version of python. Currently, macOS does not include python3 and has never had it pre-installed by Apple.
 
-You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homerew](https://brew.sh/).
+You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homebrew](https://brew.sh/).
 
 #### Homebrew
 
