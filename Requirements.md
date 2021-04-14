@@ -95,8 +95,8 @@ api = jamf.API()
 Enter your credentials, note it is only interactive if you don't have a config file--see below:
 
 	Hostname (don't forget https:// and :8443): https://example.com:8443
-	username: james
-	Password:
+	username: [API USER ACCOUNT]
+	Password: [API USER PASSWORD]
 
 Then pull some data from the server and print it out.
 
