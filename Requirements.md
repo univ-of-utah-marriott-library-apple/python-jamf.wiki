@@ -127,6 +127,8 @@ You can view all of the things you can query by going to this url on your jamf s
 
 The Keychain login item contains configuration details for your Jamf Pro server like URL, API user account name and password. It can be setup several ways.
 
+[[images/keychain_login_item_parts.png]]
+
 ### jctl
 
 First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl) and run the `setconfig.py` script. Please see that project for instructions.
