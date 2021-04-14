@@ -111,12 +111,12 @@ You should see some output like this.
 
 Are you exited? Try getting these as well.
 
-| ```python
+```python
 pprint(api.get('computers'))
 pprint(api.get('computergroups'))
 pprint(api.get('policies'))
 pprint(api.get('categories'))
-``` |
+```
 
 You can view all of the things you can query by going to this url on your jamf server. https://my.jamf.server:8443/api/
 
