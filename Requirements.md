@@ -1,6 +1,6 @@
 ## Requirements
 
-### Supported Operating Systems
+### Tested Operating Systems
 
 The `python-jamf` module has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
 
