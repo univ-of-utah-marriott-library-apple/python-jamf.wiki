@@ -64,7 +64,7 @@ pip3 install python-jamf
 
 ## Create an API User
 
-To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user named that describes it purpose, something like "python-jamf" or "jctl"", which you can do in the Jamf Pro administrative web interface in
+To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user named that describes it purpose, something like "python-jamf" or "jctl"", which you can do in the Jamf Pro administrative web interface located at:
 
 **Settings > System Settings > Jamf Pro User Accounts and Groups**
 
