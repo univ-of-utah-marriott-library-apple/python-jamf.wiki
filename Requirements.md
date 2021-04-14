@@ -118,7 +118,7 @@ pprint(api.get('policies'))
 pprint(api.get('categories'))
 ```
 
-You can view all of the things you can query by going to this url on your jamf server. https://example.com:8443/api/
+You can view all of the things you can query by going to this url on your jamf server. https://my.jamf.server:8443/api/
 
 <a name="Config"></a>
 ## Configuration File
