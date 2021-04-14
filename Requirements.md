@@ -35,7 +35,7 @@ You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homebrew](htt
 
 #### Homebrew
 
-[[images/homebrew_website_example.png = 75x]]
+[[images/homebrew_website_example.png]]
 
 For example, this is how you install python3 with Homebrew.
 
