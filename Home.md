@@ -8,6 +8,8 @@ The `python-jamf` API class doesn't hide anything from you. It handles the URL r
 
 The `python-jamf` module also provides undocumented access to Jamf Admin functionality used for uploading items to Jamf Distribution Points.
 
+[[images/python_jamf_workflow.png]]
+
 #### Supported Jamf Records
 
 Currently, the `python-jamf` module supports 56 Jamf records like Buildings, Categories, Computers, OSXConfigurationProfiles, and Policies for example.
