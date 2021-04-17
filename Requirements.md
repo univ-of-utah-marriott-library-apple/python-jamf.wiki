@@ -174,5 +174,7 @@ Using Docker Desktop on a Mac system, you can set up a Jamf Pro "sandbox" using 
 
 See the following GitHub repository [here](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) for instructions on this process.
 
+Or here is an in-depth presentation, "[Docker for Beginners(https://stream.lib.utah.edu/index.php?c=details&id=13418)]" by James Reynolds at the University of Utah, MacAdmins meeting.
+
 
 
