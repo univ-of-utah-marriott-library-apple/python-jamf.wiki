@@ -168,7 +168,9 @@ For example, if you are a Jamf Cloud customer you can get "sandbox" server that 
 
 Using Docker Desktop on a Mac system, you can setup a Jamf Pro "sandbox" using `dock-compose` and that you can quickly setup and teardown without additional server infrastructure.
 
-See the following GitHub repository [here](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro).
+[[images/python_jamf_workflow.png]]
+
+See the following GitHub repository [here](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) for instructions on this process.
 
 
 
