@@ -160,13 +160,13 @@ api = jamf.API(hostname='https://my.jamf.server:8443', username='account_name', 
 <a name="DevelopmentServer"></a>
 ## Development Server
 
-We "highly" recommend that you setup a Jamf Pro development server testing `python-jamf` module and really anything experimental or major on a development server that in case something unexpected happens it only your development server and NOT your production server.
+We "highly" recommend that you set up a Jamf Pro development server testing python-jamf module or anything experimental & major on a development server before implementing it on your production server. In case something unexpected happens it only happens development server and NOT your production server.
 
-For example, if you are a Jamf Cloud customer you can get "sandbox" server that you can experiment and test things before moving to production. Or for on-premise instances, you get a "sandbox" license that you can setup in your server infrastructure.
+For example, if you are a Jamf Cloud customer you can get a "sandbox" server that you can experiment and test things before moving to production. Or for on-premise instances, you get a "sandbox" license that you can set up in your server infrastructure.
 
 ### Docker
 
-Using Docker Desktop on a Mac system, you can setup a Jamf Pro "sandbox" using `dock-compose` and that you can quickly setup and teardown without additional server infrastructure.
+Using Docker Desktop on a Mac system, you can set up a Jamf Pro "sandbox" using `dock-compose`, and that you can quickly set up and teardown without additional server infrastructure.
 
 <p align="center">
 <img src="https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/images/docker_mac_install.png" alt="Docker for Mac Jamf Pro Sandbox Server">
