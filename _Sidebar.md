@@ -5,6 +5,7 @@
   - [Installation](./Requirements#Installation)
   - [Test Your Install](./Requirements#TestYourInstall)
   - [Keychain Login Item](./Requirements#KeychainLoginItem)
+  - [Development Server](./Requirements#DevelopmentServer)
 - [Using The API](./Using-The-Api)
   - [Getting Data](./Using-The-Api#GettingData)
   - [Posting Data](./Using-The-Api#PostingData)
