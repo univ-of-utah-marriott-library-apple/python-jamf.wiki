@@ -156,3 +156,19 @@ Or to prompt for the password, use this.
 import jamf
 api = jamf.API(hostname='https://my.jamf.server:8443', username='account_name', prompt=True)
 ```
+
+<a name="DevelopmentServer"></a>
+## Development Server
+
+We "highly" recommend that you setup a Jamf Pro development server testing `python-jamf` module and really anything experimental or major on a development server that in case something unexpected happens it only your development server and NOT your production server.
+
+For example, if you are a Jamf Cloud customer you can get "sandbox" server that you can experiment and test things before moving to production. Or for on-premise instances, you get a "sandbox" license that you can setup in your server infrastructure.
+
+### Docker
+
+Using Docker Desktop on a Mac system, you can setup a Jamf Pro "sandbox" using dock-compose and that you can quickly setup and teardown without additional server infrastructure.
+
+See the following GitHub repository [here](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro).
+
+
+
