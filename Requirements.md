@@ -160,7 +160,7 @@ api = jamf.API(hostname='https://my.jamf.server:8443', username='account_name', 
 <a name="DevelopmentServer"></a>
 ## Development Server
 
-We "highly" recommend that you set up a Jamf Pro development server testing python-jamf module or anything experimental & major on a development server before implementing it on your production server. In case something unexpected happens it only happens development server and NOT your production server.
+We "highly" recommend that you set up a Jamf Pro development server testing python-jamf module or anything experimental or major changes on a development server before implementing on your production server. In case something unexpected happens it only happens development server and NOT your production server.
 
 For example, if you are a Jamf Cloud customer you can get a "sandbox" server that you can experiment and test things before moving to production. Or for on-premise instances, you get a "sandbox" license that you can set up in your server infrastructure.
 
