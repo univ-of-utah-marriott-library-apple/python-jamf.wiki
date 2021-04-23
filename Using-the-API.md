@@ -75,7 +75,8 @@ pprint(computergroupids)
 <a name="PostingData"></a>
 ### Posting Data
 
-Create a new static computer group. Note, the id in the url ("1") is ignored and the next available id is used. The name in the url ("ignored") is also ignored and the name in the data ("realname") is what is actually used.
+#### Creating Static Computer Group
+When creating a new static computer group, the id in the url ("1") is ignored and the next available id is used. The name in the url ("ignored") is also ignored and the name in the data ("realname") is what is actually used with the static computer group.
 
 ```python
 import json
@@ -86,6 +87,7 @@ api.post("computergroups/name/ignored",json.loads( '{"computer_group": {"name": 
 <a name="UpdatingData"></a>
 ### Updating Data
 
+#### Change Computer Group Realname
 This changes the group "realname" created above to "new name".
 
 ```python
@@ -93,14 +95,12 @@ import json
 api.put("computergroups/name/realname",json.loads( '{"computer_group": {"name": "new name", "is_smart": "false", "site": {"id": "-1", "name": "None"}, "criteria": {"size": "0"}, "computers": {"size": "0"}}}' ))
 ```
 
-This is how you'd get the id.
-
 ```python
 computergroups = api.get('computergroups')['computer_groups']['computer_group']
 newgroup = [i for i in computergroups if i['name'] == 'new name']
 ```
 
-And this is how to change the name by id.
+And this is how to change the computer group name using the id.
 
 ```python
 api.put(f"computergroups/id/{newgroup[0]['id']}",json.loads( '{"computer_group": {"name": "newer name", "is_smart": "false", "site": {"id": "-1", "name": "None"}, "criteria": {"size": "0"}, "computers": {"size": "0"}}}' ))
