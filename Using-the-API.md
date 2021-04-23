@@ -1,12 +1,15 @@
 ## Using the API
 
-The API script interacts with Jamf using the get, post, put, and delete commands in combination with the API resources. To see all of your resources, go to the following URL on your server. https://example.com:8443/api
+The `API` script interacts with Jamf using the get, post, put, and delete commands in combination with the API resources. To see all of your resources, go to the following URL on your server. https://example.com:8443/api
 
-The api can be interacted with via python3 shell. This is how you set it up.
+#### Python Interpreter
+The `python-jamf` supported API's can be accessed with the Python interactive interpreter. The Python interpreter can be invoked by typing the command "python3" without any parameter followed by the "return" key at the shell prompt:
 
 ```bash
 python3
 ```
+#### Import Module
+Python code in one module gains access to the code in another module by the process of importing it. For this example, we will import `pprint` to output data and `jamf` to access the supported API's.
 
 ```python
 from pprint import pprint
