@@ -107,9 +107,9 @@ api.put(f"computergroups/id/{newgroup[0]['id']}",json.loads( '{"computer_group":
 ```
 
 <a name="DeletingData"></a>
-### Deleting data
+### Deleting Data
 
-This deletes the 2 groups we just created.
+The following example deletes the two groups we just created above:
 
 ```python
 api.delete("computergroups/name/test")
