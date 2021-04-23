@@ -171,18 +171,23 @@ for policy_hook in all_policies:
           f"api.put(\"policies/id/{policy_hook['id']}\", policy)\n\n")
 ```
 
-#### Create Custom Trigger Script
+#### Create Custom Triggers Script
 Save the script named "custom_triggers_1.py" with the following commands:
 
 ```bash
 ./custom_triggers_1.py > custom_triggers_2.py
 chmod 755 custom_triggers_2.py
 ```
-#### Edit Custom Trigger Script
-Then edit "custom_triggers_2.py "with the custom triggers you want (and remove what you don't want to modify). Then run "custom_triggers_2.py" to make modifications.
+#### Edit Custom Triggers Script
+Then edit "custom_triggers_2.py" with the custom triggers you want (and remove what you don't want to modify).
+
+Then run "custom_triggers_2.py" script to make modifications.
 
 <a name="Categories"></a>
 ### Categories
+
+#### Output All Categories
+Here is an example of how to output all the categories from your Jamf Pro server:
 
 ```python
 from jamf.category import Categories
