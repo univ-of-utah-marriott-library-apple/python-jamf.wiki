@@ -119,7 +119,7 @@ api.delete(f"computergroups/id/{newgroup[0]['id']}")
 <a name="UpdatingPolicies"></a>
 ### Updating Policies En Masse
 
-This is where the real power of this utility comes in.
+This is where the real power of `python-jamf` comes in.
 
 The following example searches all policies for the custom trigger "update_later" and replaces it with "update_now".
 
