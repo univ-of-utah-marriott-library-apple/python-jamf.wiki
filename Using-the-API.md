@@ -121,6 +121,7 @@ api.delete(f"computergroups/id/{newgroup[0]['id']}")
 
 This is where the real power of `python-jamf` comes in.
 
+#### Update Polices with Custom Triggers
 The following example searches all policies for the custom trigger "update_later" and replaces it with "update_now".
 
 ```python
@@ -141,7 +142,9 @@ for policy_hook in all_policies:
         print(f"Changed custom trigger from {custom_trigger} to update_now")
 ```
 
-The next example prints out the code you'd need to enter into a python3 repl to set the custom_triggers. Save the output of this script to a file, then edit the file with the custom triggers you want for each item. Delete the items you don't want to change.
+#### Update Polices with Custom Triggers via File
+
+The next example prints out the code you'd need to enter into a `python3` interpreter to set the custom_triggers. Save the output of this script to a file, then edit the file with the custom triggers you want for each item. Delete the items you don't want to change.
 
 ```python
 #!/usr/bin/env python3
@@ -168,14 +171,15 @@ for policy_hook in all_policies:
           f"api.put(\"policies/id/{policy_hook['id']}\", policy)\n\n")
 ```
 
-Save the script as "custom_triggers_1.py" Run it like this.
+#### Create Custom Trigger Script
+Save the script named "custom_triggers_1.py" with the following commands:
 
 ```bash
 ./custom_triggers_1.py > custom_triggers_2.py
 chmod 755 custom_triggers_2.py
 ```
-
-Then edit custom_triggers_2.py with the custom triggers you want (and remove what you don't want to modify). Then run custom_triggers_2.py.
+#### Edit Custom Trigger Script
+Then edit "custom_triggers_2.py "with the custom triggers you want (and remove what you don't want to modify). Then run "custom_triggers_2.py" to make modifications.
 
 <a name="Categories"></a>
 ### Categories
