@@ -40,7 +40,7 @@ pprint(api.get('scripts'))
 ```
 
 #### All Categories
-Get all categories (and deal with the nested dictionaries)
+Get all categories and work with the nested dictionaries
 
 ```python
 categories = api.get('categories')['categories']['category']
@@ -50,7 +50,7 @@ pprint(category_names)
 ```
 
 #### Computer Management Information
-Get computer management information (this demonstrates using an id in the get request)
+This example demonstrates using an id in the get request:
 
 ```python
 computers = api.get('computers')['computers']['computer']
