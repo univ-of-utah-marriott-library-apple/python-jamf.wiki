@@ -8,7 +8,7 @@ The `python-jamf` supported API's can be accessed with the Python interactive in
 ```bash
 python3
 ```
-#### Import Module
+#### Import Modules
 Python code in one module gains access to the code in another module by the process of importing it. For this example, we will import `pprint` to output data and `jamf` to access the supported API's.
 
 ```python
@@ -16,13 +16,12 @@ from pprint import pprint
 import jamf
 api = jamf.API()
 ```
-
 <a name="GettingData"></a>
 ### Getting Data
 
-Note: The API get method downloads the data from Jamf. If you store it in a variable, it does not update itself. If you make changes on the server, you'll need to run the API get again.
+The `API` get method downloads the associated data from the Jamf Pro server. If you store it in a variable, it does not update itself. If you make changes on the server, you’ll need to run the `API` to get updated data.
 
-Get any information from your jamf server using the classic api endpoints. This includes nested dictionaries.
+Get any information from your Jamf Pro server using the classic `API` endpoints. This includes nested dictionaries.
 
 ```python
 pprint(api.get('accounts'))
@@ -40,6 +39,7 @@ pprint(api.get('policies'))
 pprint(api.get('scripts'))
 ```
 
+#### All Categories
 Get all categories (and deal with the nested dictionaries)
 
 ```python
@@ -49,6 +49,7 @@ print(f"first category: {category_names[0]}")
 pprint(category_names)
 ```
 
+#### Computer Management Information
 Get computer management information (this demonstrates using an id in the get request)
 
 ```python
@@ -58,6 +59,7 @@ pprint(api.get(f"computermanagement/id/{computers[0]['id']}"))
 pprint(api.get(f"computermanagement/id/{computers[0]['id']}/subset/general"))
 ```
 
+#### Computer Groups with Filtering
 Getting computer groups and filtering using list comprehension filtering.
 
 ```python
