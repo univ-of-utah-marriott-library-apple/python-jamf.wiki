@@ -81,13 +81,15 @@ To use `python-jamf` you'll need to create a service account that will interact 
 <a name="TestYourInstall"></a>
 ## Test Your Install
 
-To test your install, start python3's REPL.
+To test your install, start Python interpreter called REPL. REPL stands for Read, Evaluate, Print, Loop. The REPL is how you interact with the Python Interpreter. Unlike running a file containing Python code, in the REPL you can type commands and instantly see the output printed out.
+
+To start the Python interpreter, enter the following command:
 
 ```bash
 python3
 ```
 
-Create an api
+Next, create an api with the following command:
 
 ```python
 import jamf
