@@ -30,6 +30,16 @@ or
 python3 --version
 ```
 
+<a name="QuickStart"></a>
+### Quick Start
+For those that want to try `python-jamf` quickly here are some general steps:
+
+ - Install Module & Requirements: `pip3 install python-jamf --user`
+ - Create an Jamf Pro API User
+ - Test Install:
+
+ For more details on the steps see below...
+
 <a name="Installation"></a>
 ### Installation
 
@@ -47,7 +57,7 @@ For example, this is how you install `python3` with Homebrew.
 brew install python3
 ```
 #### Install Globally
-To install python-jamf globally:
+To install `python-jamf` globally:
 
 ```bash
 sudo pip3 install python-jamf

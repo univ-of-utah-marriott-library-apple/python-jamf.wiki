@@ -2,6 +2,7 @@
 
 - [Introduction](./Home)
 - [Requirements](./Requirements)
+  - [Quick Start](./Requirements#QuickStart)
   - [Installation](./Requirements#Installation)
   - [Test Your Install](./Requirements#TestYourInstall)
   - [Keychain Login Item](./Requirements#KeychainLoginItem)
