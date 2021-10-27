@@ -20,3 +20,4 @@
   - [Contributors](./More#Contributors)
 - [Resources & Links](./Resources)
   - [Presentations](./Resources#Presentations)
+- [Release Notes](./Releases)
