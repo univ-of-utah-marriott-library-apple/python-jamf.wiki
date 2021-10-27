@@ -18,3 +18,5 @@
   - [Uninstall](./More#Uninstall)
   - [Troubleshooting](./More#Troubleshooting)
   - [Contributors](./More#Contributors)
+- [Resources & Links](./Resources)
+  - [Presentations](./Resources#Presentations)
