@@ -14,7 +14,7 @@ The `python-jamf` module also provides undocumented access to Jamf Admin functio
 
 Currently, the `python-jamf` module supports about 50 Jamf records like Buildings, Categories, Computers, OSXConfigurationProfiles, and Policies for example.
 
-Each record is a Python object, but they are generic. Objects do not have member variables for Jamf data. All Jamf Pro data is stored as a Python dictionary that is accessed with the data() method. Lists of records are not the same as a record. Early in the project this was not the case.
+Each record is a Python object, but they are generic. Objects do not have member variables for Jamf data. All Jamf Pro data is stored as a Python dictionary that is accessed with the data() method. Lists of records are not the same as a record. Early in the project, this was not the case
 
 ### Design Decisions
 
@@ -23,7 +23,7 @@ Almost all of our design decisions were based on our primary goal to make this p
 
 ### Jamf Pro Classic API
 
-The Classic API supports Basic Authentication and uses the standard User Accounts and Groups functionality of Jamf Pro. The Create, Read, Update and Delete privileges for an account or group within Jamf Pro correspond respectively with the POST, GET, PUT and DELETE HTTP methods.
+The Classic API supports Basic Authentication and uses the standard User Accounts and Groups functionality of Jamf Pro. The CRUD (**C**reate, **R**ead, **U**pdate, and **D*elete) privileges for an account or group within Jamf Pro correspond with the POST, GET, PUT and DELETE HTTP methods.
 
 See the [Classic API Overview](https://www.jamf.com/developers/apis/classic/overview/) documentation for more details.
 
