@@ -36,7 +36,8 @@ For those that want to try `python-jamf` quickly here are some general steps:
 
  - Install Module & Requirements: `pip3 install python-jamf --user`
  - Create an Jamf Pro API User
- - Test Install:
+ - Enter hostname, username, and password
+ - Test: `conf-python-jamf -t`
 
  For more details on the steps see below...
 
