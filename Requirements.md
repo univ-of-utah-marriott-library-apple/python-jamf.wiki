@@ -18,7 +18,7 @@ A keychain is an encrypted container that securely stores your account names and
 
 #### Verify Version
 
-Please make sure you have python3 running using one of the following commands:
+Please make sure you have `python3` running using one of the following commands:
 
 ```bash
 python --version
@@ -33,7 +33,7 @@ python3 --version
 <a name="Installation"></a>
 ### Installation
 
-In the past, Apple has always pre-installed Python 2 with macOS. And still did come with the release of macOS 10.15 Catalina, but with the announcement of macOS Catalina, Apple also announced that in a “future version of macOS” there will be no pre-installed version of python. Currently, macOS does not include python3 and has never had it pre-installed by Apple.
+In the past, Apple has always pre-installed Python 2 with macOS. And still did come with the release of macOS 10.15 Catalina, but with the announcement of macOS Catalina, Apple also announced that in a “future version of macOS” there will be no pre-installed version of python. Currently, macOS does not include `python3` and has never had it pre-installed by Apple.
 
 You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homebrew](https://brew.sh/).
 
@@ -41,7 +41,7 @@ You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homebrew](htt
 
 [[images/homebrew_website_example.png]]
 
-For example, this is how you install python3 with Homebrew.
+For example, this is how you install `python3` with Homebrew.
 
 ```bash
 brew install python3
@@ -61,7 +61,7 @@ To install it locally for the current user:
 pip3 install python-jamf --user
 ```
 
-If you have `/usr/local/bin/plistlib.py` make sure it is the python 3 version.
+If you have `/usr/local/bin/plistlib.py` make sure it is the `python3` version.
 
 If you don't want to install `python-jamf` globally you will also need to install requests first.
 
@@ -72,7 +72,7 @@ pip3 install python-jamf
 
 ## Create an API User
 
-To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user named that describes it purpose, something like "python-jamf" or "jctl"", which you can do in the Jamf Pro administrative web interface located at:
+To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user name that describes its purpose, something like `python-jamf` or `jctl`, which you can do in the Jamf Pro administrative web interface located at:
 
 **Settings > System Settings > Jamf Pro User Accounts and Groups**
 
@@ -81,7 +81,7 @@ To use `python-jamf` you'll need to create a service account that will interact 
 <a name="TestYourInstall"></a>
 ## Test Your Install
 
-To test your install, start Python interpreter called REPL. REPL stands for Read, Evaluate, Print, Loop. The REPL is how you interact with the Python Interpreter. Unlike running a file containing Python code, in the REPL you can type commands and instantly see the output printed out.
+To test your install, start a Python interpreter called REPL. **REPL** stands for **R**ead, **E**valuate, **P**rint, **L**oop. The REPL is how you interact with the Python Interpreter. Unlike running a file containing Python code, in the REPL you can type commands and instantly see the output printed out.
 
 To start the Python interpreter, enter the following command:
 
@@ -96,7 +96,7 @@ import jamf
 api = jamf.API()
 ```
 
-Enter your credentials, note it is only interactive if you don't have a config file--see below:
+Enter your credentials, note this is only interactive if you don't have a configuration file, see the example below:
 
 	Hostname (don't forget https:// and :8443): https://example.com:8443
 	username: [API USER ACCOUNT]
@@ -124,12 +124,14 @@ pprint(api.get('policies'))
 pprint(api.get('categories'))
 ```
 
-You can view all of the things you can query by going to this url on your jamf server. https://my.jamf.server:8443/api/
+You can view all of the things you can query by going to this url on your jamf server.
+
+https://my.jamf.server:8443/api/
 
 <a name="KeychainLoginItem"></a>
 ## Keychain Login Item
 
-The Keychain login item contains configuration details for your Jamf Pro server like URL, API user account name and password. It can be setup several ways.
+The Keychain login item contains configuration details for your Jamf Pro server like URL, API user account name, and password. It can be set up in several ways.
 
 [[images/keychain_login_item_parts.png]]
 
@@ -141,7 +143,7 @@ First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-
 
 Or you can use the [JSSImporter/python-jss configuration](https://github.com/jssimporter/python-jss/wiki/Configuration).
 
-Or you can specify it in code. You either have to specify hostname, username, and password, or you have to pass in promt=True to get it to prompt if you don't specify one of the required parameters (hostname, username, password).
+Or you can specify it in code. You either have to specify hostname, username, and password, or you have to pass in promt=True to get it to prompt if you don't specify one of the required parameters (i.e. hostname, username, password).
 
 ```bash
 python3
@@ -164,7 +166,7 @@ api = jamf.API(hostname='https://my.jamf.server:8443', username='account_name', 
 <a name="DevelopmentServer"></a>
 ## Development Server
 
-We "highly" recommend that you set up a Jamf Pro development server testing python-jamf module or anything experimental or major changes on a development server before implementing on your production server. In case something unexpected happens it only happens development server and NOT your production server.
+We "highly" recommend that you set up a Jamf Pro development server testing `python-jamf` module or anything experimental or major changes on a development server before implementing it on your production server. In case something unexpected happens it only happens development server and **NOT** your production server.
 
 For example, if you are a Jamf Cloud customer you can get a "sandbox" server that you can experiment and test things before moving to production. Or for on-premise instances, you get a "sandbox" license that you can set up in your server infrastructure.
 
