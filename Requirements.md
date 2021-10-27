@@ -13,7 +13,7 @@ For those that want to try `python-jamf` quickly here are some general steps:
  - Enter hostname, username, and password
  - Test: `conf-python-jamf -t`
 
- For more details on the steps see below...
+For more details on the steps see below...
 
 ### Python
 
