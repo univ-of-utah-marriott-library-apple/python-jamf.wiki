@@ -23,7 +23,7 @@ Almost all of our design decisions were based on our primary goal to make this p
 
 ### Jamf Pro Classic API
 
-The Classic API supports Basic Authentication and uses the standard User Accounts and Groups functionality of Jamf Pro. The CRUD (**C**reate, **R**ead, **U**pdate, and **D*elete) privileges for an account or group within Jamf Pro correspond with the POST, GET, PUT and DELETE HTTP methods.
+The Classic API supports Basic Authentication and uses the standard User Accounts and Groups functionality of Jamf Pro. The CRUD (**C**reate, **R**ead, **U**pdate, and **D**elete) privileges for an account or group within Jamf Pro correspond with the POST, GET, PUT and DELETE HTTP methods.
 
 See the [Classic API Overview](https://www.jamf.com/developers/apis/classic/overview/) documentation for more details.
 
