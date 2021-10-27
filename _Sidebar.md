@@ -21,3 +21,5 @@
 - [Resources & Links](./Resources)
   - [Presentations](./Resources#Presentations)
 - [Release Notes](./Releases)
+  - [General Updates](./Releases#GeneralUpdates)
+  - [Release Summary](./Releases#ReleaseSummary)
