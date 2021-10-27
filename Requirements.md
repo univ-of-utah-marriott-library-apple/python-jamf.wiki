@@ -4,6 +4,17 @@
 
 The `python-jamf` module has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
 
+<a name="QuickStart"></a>
+### Quick Start
+For those that want to try `python-jamf` quickly here are some general steps:
+
+ - Install Module & Requirements: `pip3 install python-jamf --user`
+ - Create an Jamf Pro API User
+ - Enter hostname, username, and password
+ - Test: `conf-python-jamf -t`
+
+ For more details on the steps see below...
+
 ### Python
 
 The `python-jamf` module requires `python3`, `keyring`, and the `requests` libraries. But if you install `python-jamf` module using `pip` (Python Package Index), the package installer for Python, these requirements will be automatically installed.
@@ -29,18 +40,6 @@ or
 ```bash
 python3 --version
 ```
-
-<a name="QuickStart"></a>
-### Quick Start
-For those that want to try `python-jamf` quickly here are some general steps:
-
- - Install Module & Requirements: `pip3 install python-jamf --user`
- - Create an Jamf Pro API User
- - Enter hostname, username, and password
- - Test: `conf-python-jamf -t`
-
- For more details on the steps see below...
-
 <a name="Installation"></a>
 ### Installation
 
