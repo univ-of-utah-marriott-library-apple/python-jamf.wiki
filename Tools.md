@@ -1,3 +1,3 @@
-## jamfconfig
+## conf-python-jamf
 
 More coming soon
