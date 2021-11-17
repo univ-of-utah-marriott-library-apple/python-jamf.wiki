@@ -7,6 +7,8 @@
   - [Test Your Install](./Requirements#TestYourInstall)
   - [Keychain Login Item](./Requirements#KeychainLoginItem)
   - [Development Server](./Requirements#DevelopmentServer)
+- [Tools](./Tools)
+  - [jamfconfig](./Tools#jamfconfg)
 - [Using The API](./Using-The-Api)
   - [Getting Data](./Using-The-Api#GettingData)
   - [Posting Data](./Using-The-Api#PostingData)
