@@ -1,12 +1,12 @@
 ### **Table of Contents**
 
 - [Introduction](./Home)
-- [Requirements](./Requirements)
-  - [Quick Start](./Requirements#QuickStart)
-  - [Installation](./Requirements#Installation)
-  - [Test Your Install](./Requirements#TestYourInstall)
-  - [Keychain Login Item](./Requirements#KeychainLoginItem)
-  - [Development Server](./Requirements#DevelopmentServer)
+- [Installing](./Installing)
+  - [Quick Start](./Installing#QuickStart)
+  - [Installation](./Installing#Installation)
+  - [Test Your Install](./Installing#TestYourInstall)
+  - [Keychain Login Item](./Installing#KeychainLoginItem)
+  - [Development Server](./Installing#DevelopmentServer)
 - [Tools](./Tools)
   - [conf-python-jamf](./Tools#conf-python-jamf)
 - [Using The API](./Using-The-Api)
