@@ -63,23 +63,6 @@ To install `python-jamf` globally:
 sudo pip3 install python-jamf
 ```
 
-#### Install for Current User
-
-To install it locally for the current user:
-
-```bash
-pip3 install python-jamf --user
-```
-
-If you have `/usr/local/bin/plistlib.py` make sure it is the `python3` version.
-
-If you don't want to install `python-jamf` globally you will also need to install requests first.
-
-```bash
-pip3 install requests
-pip3 install python-jamf
-```
-
 ## Create an API User
 
 To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user name that describes its purpose, something like `python-jamf` or `jctl`, which you can do in the Jamf Pro administrative web interface located at:
