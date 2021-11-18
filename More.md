@@ -1,3 +1,22 @@
+<a name="DevelopmentServer"></a>
+## Development Server
+
+We "highly" recommend that you set up a Jamf Pro development server testing `python-jamf` module or anything experimental or major changes on a development server before implementing it on your production server. In case something unexpected happens it only happens development server and **NOT** your production server.
+
+For example, if you are a Jamf Cloud customer you can get a "sandbox" server that you can experiment and test things before moving to production. Or for on-premise instances, you get a "sandbox" license that you can set up in your server infrastructure.
+
+### Docker
+
+Using Docker Desktop on a Mac system, you can set up a Jamf Pro "sandbox" using `docker-compose`, and that you can quickly set up and teardown without additional server infrastructure.
+
+<p align="center">
+<img src="https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/images/docker_mac_install.png" alt="Docker for Mac Jamf Pro Sandbox Server">
+</p>
+
+See the following GitHub repository [here](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) for instructions on this process.
+
+Or here is an in-depth presentation, [Docker for Beginners](https://stream.lib.utah.edu/index.php?c=details&id=13418) by James Reynolds at the University of Utah, MacAdmins meeting.
+
 <a name="RunningTests"></a>
 ## Running Tests
 
