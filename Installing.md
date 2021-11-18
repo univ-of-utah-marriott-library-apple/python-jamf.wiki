@@ -45,6 +45,35 @@ In the past, Apple has always pre-installed Python 2 with macOS. And still did c
 
 You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homebrew](https://brew.sh/).
 
+<a name="Uninstall"></a>
+### Uninstall
+
+Uninstalling `python-jamf` is easy if you installed it via `pip`. pip is the package installer for Python. To uninstall `python-jamf` run the following command:
+
+```bash
+sudo pip3 uninstall python-jamf
+
+```
+
+`pip` will ask you if you want to remove the repositories.
+
+```bash
+% sudo pip3 uninstall python-jamf
+Found existing installation: python-jamf 0.4.7
+Uninstalling python-jamf-0.4.7:
+  Would remove:
+    /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/jamf/*
+    /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/python_jamf-0.4.7.dist-info/*
+    /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/tests/*
+Proceed (y/n)?
+
+```
+
+Enter "y" and `python-jamf` will be removed.
+
+If downloaded via other means you will have to find the package and delete it from there. To find where an older `python-jamf `version is hiding, look below in the troubleshooting section.
+
+
 #### Homebrew
 
 [[images/homebrew_website_example.png]]
