@@ -59,6 +59,24 @@ In the past, Apple has always pre-installed Python 2 with macOS. And still did c
 
 You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homebrew](https://brew.sh/).
 
+#### Install
+To install `python-jamf`:
+
+```bash
+sudo pip3 install python-jamf
+
+Requirement already satisfied: python-jamf in /opt/anaconda3/lib/python3.8/site-packages (0.6.9)
+Requirement already satisfied: requests>=2.24.0 in /opt/anaconda3/lib/python3.8/site-packages (from python-jamf) (2.25.1)
+Requirement already satisfied: keyring>=23.0.0 in /opt/anaconda3/lib/python3.8/site-packages (from python-jamf) (23.2.1)
+Requirement already satisfied: importlib-metadata>=3.6 in /opt/anaconda3/lib/python3.8/site-packages (from keyring>=23.0.0->python-jamf) (3.10.0)
+Requirement already satisfied: zipp>=0.5 in /opt/anaconda3/lib/python3.8/site-packages (from importlib-metadata>=3.6->keyring>=23.0.0->python-jamf) (3.4.1)
+Requirement already satisfied: idna<3,>=2.5 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (2.10)
+Requirement already satisfied: chardet<5,>=3.0.2 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (4.0.0)
+Requirement already satisfied: urllib3<1.27,>=1.21.1 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (1.26.4)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (2020.12.5)
+```
+
+
 <a name="Uninstall"></a>
 ### Uninstall
 
@@ -96,12 +114,6 @@ For example, this is how you install `python3` with Homebrew.
 
 ```bash
 brew install python3
-```
-#### Install
-To install `python-jamf`:
-
-```bash
-sudo pip3 install python-jamf
 ```
 
 <a name="CreateAPIUser"></a>
