@@ -1,9 +1,9 @@
 ### **Table of Contents**
 
 - [Introduction](./Home)
-  - [Supported Jamf Records](./SupportedJamfRecords#Home)
-  - [Design Decisions](./DesignDecisions#Home)
-  - [Searching the Wiki](./SearchingWiki#Home)
+  - [Supported Jamf Records](./Home#SupportedJamfRecords)
+  - [Design Decisions](./Home#DesignDecisions)
+  - [Searching the Wiki](./Home#SearchingWiki)
 - [Installing](./Installing)
   - [Quick Start](./Installing#QuickStart)
   - [Installation](./Installing#Installation)
