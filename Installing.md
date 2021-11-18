@@ -6,7 +6,7 @@ The `python-jamf` module has been tested on macOS 10.14, macOS 10.15, macOS 11, 
 ### Quick Start
 For those that want to try `python-jamf` quickly here are some general steps:
 
- - Install Module & Requirements: `pip3 install python-jamf --user`
+ - Install Module & Requirements: `sudo pip3 install python-jamf`
  - Create an Jamf Pro API User
  - Enter hostname, username, and password
  - Test: `conf-python-jamf -t`
