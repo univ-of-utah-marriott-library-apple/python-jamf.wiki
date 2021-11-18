@@ -128,6 +128,6 @@ The Keychain login item contains configuration details for your Jamf Pro server 
 
 ### jctl
 
-First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl) and run the `setconfig.py` script. Please see that project for instructions.
+First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl) and run the `conf-python-jamf` script. Please see that project for instructions.
 
 
