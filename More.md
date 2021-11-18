@@ -43,14 +43,14 @@ If you see an error that says something like SyntaxError: invalid syntax, check 
 Uninstalling `python-jamf` is easy if you installed it via `pip`. pip is the package installer for Python. To uninstall `python-jamf` run the following command:
 
 ```bash
-pip3 uninstall python-jamf
+sudo pip3 uninstall python-jamf
 
 ```
 
 `pip` will ask you if you want to remove the repositories.
 
 ```bash
-% pip3 uninstall python-jamf
+% sudo pip3 uninstall python-jamf
 Found existing installation: python-jamf 0.4.7
 Uninstalling python-jamf-0.4.7:
   Would remove:
