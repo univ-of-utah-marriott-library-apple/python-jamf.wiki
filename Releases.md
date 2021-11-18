@@ -1,5 +1,3 @@
-## Release Notes
-
 <a name="GeneralUpdates"></a>
 ## General Updates
 

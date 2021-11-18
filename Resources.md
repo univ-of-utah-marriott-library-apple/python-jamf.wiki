@@ -1,5 +1,3 @@
-## Resources & Links
-
 <a name="Presentations"></a>
 ### Presentations
 

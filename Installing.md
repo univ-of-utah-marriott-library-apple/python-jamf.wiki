@@ -1,5 +1,3 @@
-## Requirements
-
 ### Tested Operating Systems
 
 The `python-jamf` module has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
@@ -56,8 +54,8 @@ For example, this is how you install `python3` with Homebrew.
 ```bash
 brew install python3
 ```
-#### Install Globally
-To install `python-jamf` globally:
+#### Install
+To install `python-jamf`:
 
 ```bash
 sudo pip3 install python-jamf
