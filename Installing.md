@@ -1,9 +1,8 @@
-### Tested Operating Systems
-
-The `python-jamf` module has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
-
 <a name="QuickStart"></a>
 ### Quick Start
+
+#### Installing
+
 For those that want to try `python-jamf` quickly here are some general steps:
 
  - Install Module & Requirements: `sudo pip3 install python-jamf`
@@ -11,7 +10,22 @@ For those that want to try `python-jamf` quickly here are some general steps:
  - Enter hostname, username, and password
  - Test: `conf-python-jamf -t`
 
+#### Uninstalling
+
+Uninstalling `python-jamf` is easy if you installed it via `pip`. `pip` is the **P**ackage **I**nstaller for **P**ython.
+
+To uninstall `python-jamf` run the following command:
+
+```bash
+sudo pip3 uninstall python-jamf
+```
+
 For more details on the steps see below...
+
+<a name="TestedOperatingSystems"></a>
+### Tested Operating Systems
+
+The `python-jamf` module has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
 
 ### Python
 
@@ -90,6 +104,7 @@ To install `python-jamf`:
 sudo pip3 install python-jamf
 ```
 
+<a name="CreateAPIUser"></a>
 ## Create an API User
 
 To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user name that describes its purpose, something like `python-jamf` or `jctl`, which you can do in the Jamf Pro administrative web interface located at:
