@@ -20,7 +20,7 @@ For more details on the steps see below...
 sudo pip3 uninstall python-jamf
 ```
 
-## Detailed instructions
+## Detailed Instructions
 
 ### Requirements
 
@@ -140,8 +140,8 @@ conf-python-jamf
 Enter hostname, username, and password.
 
 ```bash
-conf-python-jamf
-Hostname (don't forget https:// and :8443): http://jamfpro:8443
+% conf-python-jamf
+Hostname (don't forget https:// and :8443): https://jamf.example.com:8443
 Username: apiuser
 Password: [hidden]
 2021-11-19 21:11:15,100:     INFO: jamf.config.Config - save(): saving: /Users/james/Library/Preferences/edu.utah.mlib.jamfutil.plist
@@ -158,32 +158,41 @@ conf-python-jamf -t
 If you've done everything correctly you'll see something like this.
 
 ```bash
+% conf-python-jamf -t
 {'accounts': {'groups': None, 'users': {'user': {'id': '1', 'name': 'james'}}}}
 ```
 
-If you have the username or password incorrect you'll see this.
+If the username or password is incorrect you'll see this.
 
 ```bash
+% conf-python-jamf -t
 401 Unauthorized
 ```
 
-If you see this your server is incorrect you'll see this.
+If your server is incorrect you'll see this.
 
 ```bash
+% conf-python-jamf -t
 HTTPConnectionPool(host='jamfpro', port=8443): Max retries exceeded with url: /JSSResource/accounts (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff905c9e10>: Failed to establish a new connection: [Errno 111] Connection refused'))
 ```
 
-If you are using [the containerized Jamf Pro server](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) the server setting is "http://jamfpro" unless you're also running `python-jamf` inside of a container. If you're running `python-jamf` inside of one of the containers in this project the server is "http://jamfpro:8080".
+If you are using [the containerized Jamf Pro server](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) then the server setting is "http://jamfpro" unless you're also running `python-jamf` inside of a container. If you're running `python-jamf` inside of one of the containers in this project the server is "http://jamfpro:8080".
 
 ### Keychain Support via keyring
 
-To improve security with storing credentials used with the `python-jamf` module, we use the Python `keyring` library, which provides an easy way to access the system `keyring` service from python. It can be used with the macOS Keychain and Linux KWallet.
+To improve credential security we use the Python `keyring` library. This provides an easy way to access the system `keyring` service from python. The keyring uses the macOS Keychain or Linux KWallet.
 
-A keychain is an encrypted container that securely stores your account names and passwords for your Mac, apps, servers, and websites, and confidential information, such as credit card numbers or bank account PIN numbers. In reference to `python-jamf` module it will securely store your Jamf Pro server URL, API user account name, and password on the Mac system you are using the module.
+Keychain and KWallet are encrypted files that securely stores your account names and  passwords for applications, servers, websites, and confidential information such as credit card numbers or bank account PIN numbers. `conf-python-jamf` will securely store your Jamf Pro server URL, API user account name, and password in either the macOS Keychain or Linux KWallet.
 
 [[images/keychain_item_attributes_example.png]]
 
-Because of this you will get prompts asking you to allow Python to access your keychain.
+Because of this you will get prompts asking you to allow Python to access your Keychain. If you don't want to give Python access use the AutoPkg preferences to store your Jamf Pro server and credentials. Note, these credentials are not encrypted and can be read by any of your processes on your computer.
+
+```bash
+defaults write com.github.autopkg JSS_URL https://jamf.example.com
+defaults write com.github.autopkg API_USERNAME apiUser
+defaults write com.github.autopkg API_PASSWORD apiPass
+```
 
 ## Testing the installation in a Python script
 
