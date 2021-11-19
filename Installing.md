@@ -1,118 +1,126 @@
 <a name="QuickStart"></a>
-### Quick Start
+## Quick Start
 
-#### Installing
-
- - Install Module & Requirements: `sudo pip3 install python-jamf`
- - On your Jamf Pro server create a Jamf Pro API User
- - Config: `conf-python-jamf`
- - Enter hostname, username, and password
- - Test: `conf-python-jamf -t`
-
-#### Uninstalling
-
-```bash
-sudo pip3 uninstall python-jamf
-```
-
-For more details on the steps see below...
-
-<a name="TestedOperatingSystems"></a>
-### Tested Operating Systems
-
-The `python-jamf` module has been tested on macOS 10.14, macOS 10.15, macOS 11, and CentOS 7.
-
-### Python
-
-The `python-jamf` module requires `python3`, `keyring`, and the `requests` libraries. But if you install `python-jamf` module using `pip` (Python Package Index), the package installer for Python, these requirements will be automatically installed.
-
-#### Keychain Support via keyring
-
-To improve security with storing credentials used with the `python-jamf` module, we have deprecated the use of a property list file for storing configuration information and have migrated to use the Python `keyring` library, which provides an easy way to access the system `keyring` service from python. It can be used with the macOS Keychain and Linux KWallet.
-
-A keychain is an encrypted container that securely stores your account names and passwords for your Mac, apps, servers, and websites, and confidential information, such as credit card numbers or bank account PIN numbers. In reference to `python-jamf` module it will securely store your Jamf Pro server URL, API user account name, and password on the Mac system you are using the module.
-
-[[images/keychain_item_attributes_example.png]]
-
-#### Verify Version
-
-Please make sure you have `python3` running using one of the following commands:
-
-```bash
-python --version
-```
-
-or
-
-```bash
-python3 --version
-```
-<a name="Installation"></a>
-### Installation
-
-In the past, Apple has always pre-installed Python 2 with macOS. And still did come with the release of macOS 10.15 Catalina, but with the announcement of macOS Catalina, Apple also announced that in a “future version of macOS” there will be no pre-installed version of python. Currently, macOS does not include `python3` and has never had it pre-installed by Apple.
-
-You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homebrew](https://brew.sh/).
-
-#### Install
-To install `python-jamf`:
+### Installing
 
 ```bash
 sudo pip3 install python-jamf
-
-Requirement already satisfied: python-jamf in /opt/anaconda3/lib/python3.8/site-packages (0.6.9)
-Requirement already satisfied: requests>=2.24.0 in /opt/anaconda3/lib/python3.8/site-packages (from python-jamf) (2.25.1)
-Requirement already satisfied: keyring>=23.0.0 in /opt/anaconda3/lib/python3.8/site-packages (from python-jamf) (23.2.1)
-Requirement already satisfied: importlib-metadata>=3.6 in /opt/anaconda3/lib/python3.8/site-packages (from keyring>=23.0.0->python-jamf) (3.10.0)
-Requirement already satisfied: zipp>=0.5 in /opt/anaconda3/lib/python3.8/site-packages (from importlib-metadata>=3.6->keyring>=23.0.0->python-jamf) (3.4.1)
-Requirement already satisfied: idna<3,>=2.5 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (2.10)
-Requirement already satisfied: chardet<5,>=3.0.2 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (4.0.0)
-Requirement already satisfied: urllib3<1.27,>=1.21.1 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (1.26.4)
-Requirement already satisfied: certifi>=2017.4.17 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (2020.12.5)
 ```
 
+- On your Jamf Pro server create a Jamf Pro API User
+- Configure: `conf-python-jamf`
+- Enter hostname, username, and password
+- Test: `conf-python-jamf -t`
+- You should see something like `{'accounts': {'groups': None, 'users': {'user': {'id': '1', 'name': 'james'}}}}`
 
-<a name="Uninstall"></a>
-### Uninstall
+For more details on the steps see below...
 
-Uninstalling `python-jamf` is easy if you installed it via `pip`. pip is the package installer for Python. To uninstall `python-jamf` run the following command:
+### Uninstalling
 
 ```bash
 sudo pip3 uninstall python-jamf
-
 ```
 
-`pip` will ask you if you want to remove the repositories.
+## Detailed instructions
 
-```bash
-% sudo pip3 uninstall python-jamf
-Found existing installation: python-jamf 0.4.7
-Uninstalling python-jamf-0.4.7:
-  Would remove:
-    /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/jamf/*
-    /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/python_jamf-0.4.7.dist-info/*
-    /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/tests/*
-Proceed (y/n)?
+### Requirements
 
-```
+Tested operating systems: macOS 10.14, macOS 10.15, macOS 11, and CentOS 7. It probably works on lots of other operating systems.
 
-Enter "y" and `python-jamf` will be removed.
+[__Jamf Pro__](https://www.jamf.com/) is a commercial product. This project interacts with Jamf Pro and there's not much use for it without Jamf Pro. We are assuming you already have this all set up.
 
-If downloaded via other means you will have to find the package and delete it from there. To find where an older `python-jamf `version is hiding, look below in the troubleshooting section.
+__Python3__. This project does not work with the Python 2.7 that comes with macOS and we aren't going to support it. macOS does not come with python3 (and probably never will). You must install Python3. There are several ways to install it.
 
-
-#### Homebrew
-
-[[images/homebrew_website_example.png]]
-
-For example, this is how you install `python3` with Homebrew.
+You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homebrew](https://brew.sh/). This is how you install it with Homebrew.
 
 ```bash
 brew install python3
 ```
 
-<a name="CreateAPIUser"></a>
-## Create an API User
+Make sure it works.
+
+```bash
+python3
+pip3 --version
+```
+
+### Install
+
+```bash
+sudo pip3 install python-jamf
+```
+
+pip will install python-jamf and it's requirements. You'll see something like this.
+
+```bash
+% sudo pip3 install python-jamf
+Collecting python-jamf
+  Downloading python_jamf-0.7.2-py3-none-any.whl (118 kB)
+     |████████████████████████████████| 118 kB 4.4 MB/s
+Collecting keyring>=23.0.0
+  Downloading keyring-23.2.1-py3-none-any.whl (33 kB)
+Collecting requests>=2.24.0
+  Downloading requests-2.26.0-py2.py3-none-any.whl (62 kB)
+     |████████████████████████████████| 62 kB 2.6 MB/s
+Collecting importlib-metadata>=3.6
+  Downloading importlib_metadata-4.8.2-py3-none-any.whl (17 kB)
+Collecting jeepney>=0.4.2
+  Downloading jeepney-0.7.1-py3-none-any.whl (54 kB)
+     |████████████████████████████████| 54 kB 8.3 MB/s
+Collecting SecretStorage>=3.2
+  Downloading SecretStorage-3.3.1-py3-none-any.whl (15 kB)
+Collecting zipp>=0.5
+  Downloading zipp-3.6.0-py3-none-any.whl (5.3 kB)
+Collecting urllib3<1.27,>=1.21.1
+  Downloading urllib3-1.26.7-py2.py3-none-any.whl (138 kB)
+     |████████████████████████████████| 138 kB 25.5 MB/s
+Collecting idna<4,>=2.5
+  Downloading idna-3.3-py3-none-any.whl (61 kB)
+     |████████████████████████████████| 61 kB 17.5 MB/s
+Collecting certifi>=2017.4.17
+  Downloading certifi-2021.10.8-py2.py3-none-any.whl (149 kB)
+     |████████████████████████████████| 149 kB 38.3 MB/s
+Collecting charset-normalizer~=2.0.0
+  Downloading charset_normalizer-2.0.7-py3-none-any.whl (38 kB)
+Collecting cryptography>=2.0
+  Downloading cryptography-35.0.0-cp36-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.manylinux_2_24_aarch64.whl (3.2 MB)
+     |████████████████████████████████| 3.2 MB 44.0 MB/s
+Collecting cffi>=1.12
+  Downloading cffi-1.15.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (448 kB)
+     |████████████████████████████████| 448 kB 10.5 MB/s
+Collecting pycparser
+  Downloading pycparser-2.21-py2.py3-none-any.whl (118 kB)
+     |████████████████████████████████| 118 kB 57.1 MB/s
+Installing collected packages: pycparser, cffi, zipp, jeepney, cryptography, urllib3, SecretStorage, importlib-metadata, idna, charset-normalizer, certifi, requests, keyring, python-jamf
+Successfully installed SecretStorage-3.3.1 certifi-2021.10.8 cffi-1.15.0 charset-normalizer-2.0.7 cryptography-35.0.0 idna-3.3 importlib-metadata-4.8.2 jeepney-0.7.1 keyring-23.2.1 pycparser-2.21 python-jamf-0.7.2 requests-2.26.0 urllib3-1.26.7 zipp-3.6.0
+```
+
+### Uninstall
+
+```bash
+sudo pip3 uninstall python-jamf
+```
+
+This will remove python-jamf.  It will look something like this.
+
+```bash
+% sudo pip3 uninstall python-jamf
+Found existing installation: python-jamf 0.7.2
+Uninstalling python-jamf-0.7.2:
+  Would remove:
+    /usr/local/bin/conf-python-jamf
+    /usr/local/lib/python3.10/site-packages/jamf/*
+    /usr/local/lib/python3.10/site-packages/python_jamf-0.7.2.dist-info/*
+    /usr/local/lib/python3.10/site-packages/tests/*
+Proceed (Y/n)? y
+  Successfully uninstalled python-jamf-0.7.2
+```
+
+Enter "y" and `python-jamf` will be removed.
+
+If downloaded via other means you will have to find the package and delete it manually.
+
+### Create an API User
 
 To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user name that describes its purpose, something like `python-jamf` or `jctl`, which you can do in the Jamf Pro administrative web interface located at:
 
@@ -120,29 +128,84 @@ To use `python-jamf` you'll need to create a service account that will interact 
 
 [[images/jamf_pro-user_accounts_and_groups_example.png]]
 
-<a name="TestYourInstall"></a>
-## Test Your Install
+### Configure
 
-To test your install, start a Python interpreter called REPL. **REPL** stands for **R**ead, **E**valuate, **P**rint, **L**oop. The REPL is how you interact with the Python Interpreter. Unlike running a file containing Python code, in the REPL you can type commands and instantly see the output printed out.
+If you already have ~/Library/Preferences/com.github.autopkg.plist configured, `python-jamf` will use those credentials. If /Library/Preferences/com.jamfsoftware.jamf.plist exists `python-jamf` will use that for the server and username and it will ask for a password. If you don't have either of those, `python-jamf` will ask for a password every time it runs unless you use `conf-python-jamf` to set `python-jamf` specific credentials.
 
-To start the Python interpreter, enter the following command:
+```bash
+conf-python-jamf
+```
+
+Enter hostname, username, and password.
+
+```bash
+conf-python-jamf
+Hostname (don't forget https:// and :8443): http://jamfpro:8443
+Username: apiuser
+Password: [hidden]
+2021-11-19 21:11:15,100:     INFO: jamf.config.Config - save(): saving: /Users/james/Library/Preferences/edu.utah.mlib.jamfutil.plist
+```
+
+On macOS the settings are stored in ~/Library/Preferences/edu.utah.mlib.jamfutil.plist. On Linux the settings are stored in ~/.edu.utah.mlib.jamfutil.plist.
+
+### Test the Connection
+
+```bash
+conf-python-jamf -t
+```
+
+If you've done everything correctly you'll see something like this.
+
+```bash
+{'accounts': {'groups': None, 'users': {'user': {'id': '1', 'name': 'james'}}}}
+```
+
+If you have the username or password incorrect you'll see this.
+
+```bash
+401 Unauthorized
+```
+
+If you see this your server is incorrect you'll see this.
+
+```bash
+HTTPConnectionPool(host='jamfpro', port=8443): Max retries exceeded with url: /JSSResource/accounts (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff905c9e10>: Failed to establish a new connection: [Errno 111] Connection refused'))
+```
+
+If you are using [the containerized Jamf Pro server](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) the server setting is "http://jamfpro" unless you're also running `python-jamf` inside of a container. If you're running `python-jamf` inside of one of the containers in this project the server is "http://jamfpro:8080".
+
+### Keychain Support via keyring
+
+To improve security with storing credentials used with the `python-jamf` module, we use the Python `keyring` library, which provides an easy way to access the system `keyring` service from python. It can be used with the macOS Keychain and Linux KWallet.
+
+A keychain is an encrypted container that securely stores your account names and passwords for your Mac, apps, servers, and websites, and confidential information, such as credit card numbers or bank account PIN numbers. In reference to `python-jamf` module it will securely store your Jamf Pro server URL, API user account name, and password on the Mac system you are using the module.
+
+[[images/keychain_item_attributes_example.png]]
+
+Because of this you will get prompts asking you to allow Python to access your keychain.
+
+## Testing the installation in a Python script
+
+Start a Python REPL interpreter.
 
 ```bash
 python3
 ```
 
-Next, create an api with the following command:
+Create an api with the following command:
 
 ```python
 import jamf
 api = jamf.API()
 ```
 
-Enter your credentials, note this is only interactive if you don't have a configuration file, see the example below:
+If you haven't configured python-jamf yet, it will ask for credentials.
 
-	Hostname (don't forget https:// and :8443): https://example.com:8443
-	username: [API USER ACCOUNT]
-	Password: [API USER PASSWORD]
+```
+Hostname (don't forget https:// and :8443): https://jamf.example.com:8443
+Username: [API USER ACCOUNT]
+Password: [API USER PASSWORD]
+```
 
 Then pull some data from the server and print it out.
 
@@ -153,11 +216,11 @@ pprint(api.get('accounts'))
 
 You should see some output like this.
 
-	{'accounts': {'groups': None,
-				'users': {'user': [{'id': '2', 'name': 'james'},
-									{'id': '1', 'name': 'root'}]}}}
+```
+{'accounts': {'groups': None, 'users': {'user': {'id': '1', 'name': 'james'}}}}
+```
 
-Are you exited? Try getting these as well.
+Are you excited? Try getting these as well.
 
 ```python
 pprint(api.get('computers'))
@@ -166,19 +229,12 @@ pprint(api.get('policies'))
 pprint(api.get('categories'))
 ```
 
-You can view all of the things you can query by going to this url on your jamf server.
+Using `python-jamf` can view everything available at the following url on your jamf server.
 
-https://my.jamf.server:8443/api/
+https://jamf.example.com:8443/api/
 
-<a name="KeychainLoginItem"></a>
-## Keychain Login Item
-
-The Keychain login item contains configuration details for your Jamf Pro server like URL, API user account name, and password. It can be set up in several ways.
-
-[[images/keychain_login_item_parts.png]]
+Note, `jctl` is limited by certain record types, `python-jamf` is not.
 
 ### jctl
 
-First, you can download [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl) and run the `conf-python-jamf` script. Please see that project for instructions.
-
-
+To install `jctl`, see the [instructions on the jctl wiki](https://github.com/univ-of-utah-marriott-library-apple/jctl/wiki/Installing).
