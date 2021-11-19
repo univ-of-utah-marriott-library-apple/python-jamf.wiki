@@ -28,9 +28,9 @@ Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, and __
 
 [__Jamf Pro__](https://www.jamf.com/) is a commercial product. This project interacts with Jamf Pro and there's not much use for it without Jamf Pro. We are assuming you already have this all set up.
 
-__Python3__. This project does not work with the Python 2.7 that comes with macOS and we aren't going to support it. macOS does not come with python3 (and probably never will). You must install Python3. There are several ways to install it.
+[__Python3__](https://www.python.org/downloads/). This project does not work with the Python 2.7 that comes with macOS and we aren't going to support it. macOS does not come with python3 (and probably never will). You must install Python3. There are several ways to install it.
 
-You can get python3 with [Anaconda](https://www.anaconda.com/) or [Homebrew](https://brew.sh/). This is how you install it with Homebrew.
+You can [download and install a python3 package](https://www.python.org/downloads/), or it is installed when you install [Anaconda](https://www.anaconda.com/), or you can use [Homebrew](https://brew.sh/). This is how you install it with Homebrew.
 
 ```bash
 brew install python3
