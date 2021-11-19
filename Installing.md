@@ -1,4 +1,3 @@
-<a name="QuickStart"></a>
 ## Quick Start
 
 ### Installing
@@ -25,7 +24,7 @@ sudo pip3 uninstall python-jamf
 
 ### Requirements
 
-Tested operating systems: macOS 10.14, macOS 10.15, macOS 11, and CentOS 7. It probably works on lots of other operating systems.
+Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, and __CentOS 7__. It probably works on lots of other operating systems.
 
 [__Jamf Pro__](https://www.jamf.com/) is a commercial product. This project interacts with Jamf Pro and there's not much use for it without Jamf Pro. We are assuming you already have this all set up.
 
@@ -46,13 +45,15 @@ pip3 --version
 
 ### Install
 
+Install python-jamf.
+
 ```bash
 sudo pip3 install python-jamf
 ```
 
-pip will install python-jamf and it's requirements. You'll see something like this.
+pip will install python-jamf and its requirements. You'll see something like this.
 
-```bash
+```
 % sudo pip3 install python-jamf
 Collecting python-jamf
   Downloading python_jamf-0.7.2-py3-none-any.whl (118 kB)
@@ -103,7 +104,7 @@ sudo pip3 uninstall python-jamf
 
 This will remove python-jamf.  It will look something like this.
 
-```bash
+```
 % sudo pip3 uninstall python-jamf
 Found existing installation: python-jamf 0.7.2
 Uninstalling python-jamf-0.7.2:
@@ -130,7 +131,7 @@ To use `python-jamf` you'll need to create a service account that will interact 
 
 ### Configure
 
-If you already have ~/Library/Preferences/com.github.autopkg.plist configured, `python-jamf` will use those credentials. If /Library/Preferences/com.jamfsoftware.jamf.plist exists `python-jamf` will use that for the server and username and it will ask for a password. If you don't have either of those, `python-jamf` will ask for a password every time it runs unless you use `conf-python-jamf` to set `python-jamf` specific credentials.
+Use `conf-python-jamf` to set `python-jamf` specific credentials. Or, if you already have ~/Library/Preferences/com.github.autopkg.plist configured, `python-jamf` will use those credentials. If you don't have that but /Library/Preferences/com.jamfsoftware.jamf.plist exists `python-jamf` will use that for the server and username and it will ask for a password. If you don't have either of those, `python-jamf` will ask for a password every time it runs unless you use `conf-python-jamf` to set `python-jamf` specific credentials.
 
 ```bash
 conf-python-jamf
