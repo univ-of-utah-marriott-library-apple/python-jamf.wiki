@@ -3,8 +3,6 @@
 
 #### Installing
 
-For those that want to try `python-jamf` quickly here are some general steps:
-
  - Install Module & Requirements: `sudo pip3 install python-jamf`
  - On your Jamf Pro server create a Jamf Pro API User
  - Config: `conf-python-jamf`
@@ -12,10 +10,6 @@ For those that want to try `python-jamf` quickly here are some general steps:
  - Test: `conf-python-jamf -t`
 
 #### Uninstalling
-
-Uninstalling `python-jamf` is easy if you installed it via `pip`. `pip` is the **P**ackage **I**nstaller for **P**ython.
-
-To uninstall `python-jamf` run the following command:
 
 ```bash
 sudo pip3 uninstall python-jamf
