@@ -142,9 +142,9 @@ Enter hostname, username, and password.
 ```bash
 % conf-python-jamf
 Hostname (don't forget https:// and :8443): https://jamf.example.com:8443
-Username: apiuser
+Username: [MyAPIUser]
 Password: [hidden]
-2021-11-19 21:11:15,100:     INFO: jamf.config.Config - save(): saving: /Users/james/Library/Preferences/edu.utah.mlib.jamfutil.plist
+2021-11-19 21:11:15,100:     INFO: jamf.config.Config - save(): saving: /Users/[UserAccountName]/Library/Preferences/edu.utah.mlib.jamfutil.plist
 ```
 
 On macOS the settings are stored in ~/Library/Preferences/edu.utah.mlib.jamfutil.plist. On Linux the settings are stored in ~/.edu.utah.mlib.jamfutil.plist.
