@@ -194,9 +194,9 @@ defaults write com.github.autopkg API_USERNAME apiUser
 defaults write com.github.autopkg API_PASSWORD apiPass
 ```
 
-## Testing the installation in a Python script
+## Testing Installation with Python
 
-Start a Python REPL interpreter.
+To test the installation with python, first, start a Python REPL interpreter.
 
 ```bash
 python3
@@ -209,7 +209,7 @@ import jamf
 api = jamf.API()
 ```
 
-If you haven't configured python-jamf yet, it will ask for credentials.
+If you haven't configured `python-jamf` yet, it will ask for credentials.
 
 ```
 Hostname (don't forget https:// and :8443): https://jamf.example.com:8443
