@@ -13,7 +13,7 @@
   - [Configure](./Installing#configure)
   - [Test Your Connection](./Installing#test-your-connection)
   - [Keychain Support via keyring](./Installing#keychain-support-via-keyring)
-  - [Testing the installation in a Python script](./Installing#testing-the-installation-in-a-python-script)
+  - [Testing Installation with Python](./Installing#testing-installation-with-python)
 - [Using The API](./Using-The-Api)
   - [Getting Data](./Using-The-Api#GettingData)
   - [Posting Data](./Using-The-Api#PostingData)
