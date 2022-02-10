@@ -3,7 +3,7 @@
 ### Installing
 
 ```bash
-sudo pip3 install python-jamf
+% sudo pip3 install python-jamf
 ```
 
 - On your Jamf Pro server create a Jamf Pro API User
@@ -17,7 +17,7 @@ For more details on the steps see below...
 ### Uninstalling
 
 ```bash
-sudo pip3 uninstall python-jamf
+% sudo pip3 uninstall python-jamf
 ```
 
 ## Detailed Instructions
@@ -48,7 +48,7 @@ pip3 --version
 Install python-jamf.
 
 ```bash
-sudo pip3 install python-jamf
+% sudo pip3 install python-jamf
 ```
 
 pip will install python-jamf and its requirements. You'll see something like this.
@@ -128,13 +128,13 @@ Upgrading `jctl` is easy if you installed it via `pip`. `pip` is the **P**ackage
 To upgrade `jctl` run the following command:
 
 ```bash
-sudo pip3 install --upgrade jctl
+% sudo pip3 install --upgrade jctl
 ```
 
 For example, it will look something like this:
 
 ```
-sudo pip3 install --upgrade python-jamf
+% sudo pip3 install --upgrade python-jamf
 WARNING: The directory '/Users/mac/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you may want sudo's -H flag.
 Requirement already satisfied: python-jamf in /opt/anaconda3/lib/python3.8/site-packages (0.7.3)
 Requirement already satisfied: requests>=2.24.0 in /opt/anaconda3/lib/python3.8/site-packages (from python-jamf) (2.25.1)
@@ -160,7 +160,7 @@ To use `python-jamf` you'll need to create a service account that will interact 
 Use `conf-python-jamf` to set `python-jamf` specific credentials. Or, if you already have ~/Library/Preferences/com.github.autopkg.plist configured, `python-jamf` will use those credentials. If you don't have that but /Library/Preferences/com.jamfsoftware.jamf.plist exists `python-jamf` will use that for the server and username and it will ask for a password. If you don't have either of those, `python-jamf` will ask for a password every time it runs unless you use `conf-python-jamf` to set `python-jamf` specific credentials.
 
 ```bash
-conf-python-jamf
+% conf-python-jamf
 ```
 
 Enter hostname, username, and password.
