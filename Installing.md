@@ -24,7 +24,7 @@ For more details on the steps see below...
 
 ### Requirements
 
-Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, _macOS 12__, and __CentOS 7__. It probably works on lots of other operating systems.
+Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, __macOS 12__, and __CentOS 7__. It probably works on lots of other operating systems.
 
 [__Jamf Pro__](https://www.jamf.com/) is a commercial product. This project interacts with Jamf Pro and there's not much use for it without Jamf Pro. We are assuming you already have this all set up.
 
