@@ -123,12 +123,12 @@ If downloaded via other means you will have to find the package and delete it ma
 
 ### Upgrading
 
-Upgrading `jctl` is easy if you installed it via `pip`. `pip` is the **P**ackage **I**nstaller for **P**ython.
+Upgrading `python-jamf` is easy if you installed it via `pip`. `pip` is the **P**ackage **I**nstaller for **P**ython.
 
-To upgrade `jctl` run the following command:
+To upgrade `python-jamf` run the following command:
 
 ```bash
-% sudo pip3 install --upgrade jctl
+% sudo pip3 install --upgrade python-jamf
 ```
 
 For example, it will look something like this:
