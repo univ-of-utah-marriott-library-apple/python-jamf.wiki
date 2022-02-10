@@ -9,7 +9,7 @@
   - [Requirements](./Installing#requirements)
   - [Install](./Installing#install)
   - [Uninstall](./Installing#uninstall)
-  - [Upgrade](./Installing#upgrade)
+  - [Upgrade](./Installing#upgrading)
   - [Create an API User](./Installing#create-an-api-user)
   - [Configure](./Installing#configure)
   - [Test Your Connection](./Installing#test-your-connection)
