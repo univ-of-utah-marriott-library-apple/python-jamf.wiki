@@ -146,6 +146,22 @@ Requirement already satisfied: certifi>=2017.4.17 in /opt/anaconda3/lib/python3.
 Requirement already satisfied: chardet<5,>=3.0.2 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (4.0.0)
 ```
 
+### Version
+
+To display the version of `python-jamf` installed, run the following command:
+
+```bash
+jctl --version
+```
+
+For example, it will look something like this:
+
+```
+jctl --version
+jctl 1.1.15
+python_jamf 0.7.3 (0.6.9 required)
+```
+
 ### Create an API User
 
 To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user name that describes its purpose, something like `python-jamf` or `jctl`, which you can do in the Jamf Pro administrative web interface located at:

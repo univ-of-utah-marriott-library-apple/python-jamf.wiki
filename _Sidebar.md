@@ -10,6 +10,7 @@
   - [Install](./Installing#install)
   - [Uninstall](./Installing#uninstall)
   - [Upgrade](./Installing#upgrading)
+  - [Version](./Installing#version)
   - [Create an API User](./Installing#create-an-api-user)
   - [Configure](./Installing#configure)
   - [Test Your Connection](./Installing#test-your-connection)
