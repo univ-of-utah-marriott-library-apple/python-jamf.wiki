@@ -27,6 +27,8 @@
   - [Development Server](./More#development-server)
   - [Running Tests](./More#running-tests)
   - [Troubleshooting](./More#troubleshooting)
+  - [Roadmap](./More#roadmap)
+  - [Contributing](./More#contributing)
   - [Contributors](./More#contributors)
 - [Resources & Links](./Resources)
   - [Presentations](./Resources#presentations)

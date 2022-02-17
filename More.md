@@ -90,6 +90,14 @@ Required-by:
 ```
 By the time that you have reached the `pip` installed directory, the other `python-jamf` should have been discovered.
 
+## Roadmap
+
+Please see the [Roadmap in the jctl wiki](https://github.com/univ-of-utah-marriott-library-apple/jctl/wiki/Contribute#roadmap).
+
+## Contributing
+
+Please see the [Contribute page in the jctl wiki](https://github.com/univ-of-utah-marriott-library-apple/jctl/wiki/Contribute#how-to-contribute).
+
 ## Contributors
 
 - Sam Forester
