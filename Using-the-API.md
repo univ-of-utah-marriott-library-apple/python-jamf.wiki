@@ -16,7 +16,6 @@ from pprint import pprint
 import jamf
 api = jamf.API()
 ```
-<a name="GettingData"></a>
 ### Getting Data
 
 The `API` get method downloads the associated data from the Jamf Pro server. If you store it in a variable, it does not update itself. If you make changes on the server, you’ll need to run the `API` to get updated data.
@@ -72,7 +71,6 @@ computergroupids = [i['id'] for i in computergroups]
 pprint(computergroupids)
 ```
 
-<a name="PostingData"></a>
 ### Posting Data
 
 #### Creating Static Computer Group
@@ -84,7 +82,6 @@ api.post("computergroups/id/1",json.loads( '{"computer_group": {"name": "test", 
 api.post("computergroups/name/ignored",json.loads( '{"computer_group": {"name": "realname", "is_smart": "false", "site": {"id": "-1", "name": "None"}, "criteria": {"size": "0"}, "computers": {"size": "0"}}}' ))
 ```
 
-<a name="UpdatingData"></a>
 ### Updating Data
 
 #### Change Computer Group Realname
@@ -106,7 +103,6 @@ And this is how to change the computer group name using the id.
 api.put(f"computergroups/id/{newgroup[0]['id']}",json.loads( '{"computer_group": {"name": "newer name", "is_smart": "false", "site": {"id": "-1", "name": "None"}, "criteria": {"size": "0"}, "computers": {"size": "0"}}}' ))
 ```
 
-<a name="DeletingData"></a>
 ### Deleting Data
 
 The following example deletes the two groups we just created above:
@@ -116,7 +112,6 @@ api.delete("computergroups/name/test")
 api.delete(f"computergroups/id/{newgroup[0]['id']}")
 ```
 
-<a name="UpdatingPolicies"></a>
 ### Updating Policies En Masse
 
 This is where the real power of `python-jamf` comes in.
@@ -183,7 +178,6 @@ Then edit "custom_triggers_2.py" with the custom triggers you want (and remove w
 
 Then run "custom_triggers_2.py" script to make modifications.
 
-<a name="Categories"></a>
 ### Categories
 
 #### Output All Categories

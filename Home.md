@@ -1,6 +1,5 @@
 # Welcome to the python-jamf wiki!
 
-<a name="Introduction"></a>
 ## Introduction
 
 `python-jamf` is a Python 3 module to access the Jamf Pro Classic API. The Classic API is the primary tool for programmatic access to data on a Jamf Pro server to allow integrations with other utilities or systems. The concept behind it is to have a class or simply a collection of data (variables) and methods (functions) that maps directly to the API (https://example.com:8443/api).
@@ -11,14 +10,12 @@ The `python-jamf` module also provides undocumented access to Jamf Admin functio
 
 [[images/python_jamf_workflow.png]]
 
-<a name="SupportedJamfRecords"></a>
 #### Supported Jamf Records
 
 Currently, the `python-jamf` module supports about 50 Jamf records like Buildings, Categories, Computers, OSXConfigurationProfiles, and Policies for example.
 
 Each record is a Python object, but they are generic. Objects do not have member variables for Jamf data. All Jamf Pro data is stored as a Python dictionary that is accessed with the data() method. Lists of records are not the same as a record. Early in the project, this was not the case
 
-<a name="DesignDecisions"></a>
 ### Design Decisions
 
 Almost all of our design decisions were based on our primary goal to make this project as minimal as possible but to be as functional as possible. The reason why we value minimalism so much is that we wanted to be able to create `python-jamf` as quickly as possible but maintain it with minimal effort.
@@ -38,7 +35,6 @@ At JNUC 2016, Jamf announced the [Jamf Pro Universal API](https://www.jamf.com/d
 <img src="https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/images/unversial_api_under_construction.png" alt="Jamf Pro Universal API Under Construction">
 </p>
 
-<a name="SearchingWiki"></a>
 ### Searching the Wiki
 
 To search this wiki use the "Search" field in the GitHub navigation bar above. Then on the search results page select the "Wiki" option or [click here](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/search?q=&type=Wikis&utf8=✓) and search.

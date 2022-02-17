@@ -1,4 +1,3 @@
-<a name="DevelopmentServer"></a>
 ## Development Server
 
 We "highly" recommend that you set up a Jamf Pro development server testing `python-jamf` module or anything experimental or major changes on a development server before implementing it on your production server. In case something unexpected happens it only happens development server and **NOT** your production server.
@@ -17,7 +16,6 @@ See the following GitHub repository [here](https://github.com/magnusviri/dockerf
 
 Or here is an in-depth presentation, [Docker for Beginners](https://stream.lib.utah.edu/index.php?c=details&id=13418) by James Reynolds at the University of Utah, MacAdmins meeting.
 
-<a name="RunningTests"></a>
 ## Running Tests
 
 The following doesn't work as of 2020/12.
@@ -37,7 +35,6 @@ python3 -m jamf.tests.test_package
 
 If you see an error that says something like SyntaxError: invalid syntax, check to see if you're using python3.
 
-<a name="TroubleShooting"></a>
 ## Troubleshooting
 
 ### Errors
@@ -93,7 +90,6 @@ Required-by:
 ```
 By the time that you have reached the `pip` installed directory, the other `python-jamf` should have been discovered.
 
-<a name="Contributors"></a>
 ## Contributors
 
 - Sam Forester
