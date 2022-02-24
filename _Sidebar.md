@@ -35,6 +35,7 @@
 - [How to Contribute](https://github.com/univ-of-utah-marriott-library-apple/jctl/wiki/Contribute)
   - [Roadmap](https://github.com/univ-of-utah-marriott-library-apple/jctl/wiki/Contribute#Roadmap)
   - [How to Contribute](https://github.com/univ-of-utah-marriott-library-apple/jctl/wiki/Contribute#how-to-contribute)
+  - [Help Wanted](https://github.com/univ-of-utah-marriott-library-apple/jctl/wiki/Contribute#help-wanted)
   - [The Github Code Contribution Lifecycle](https://github.com/univ-of-utah-marriott-library-apple/jctl/wiki/Contribute#the-github-code-contribution-lifecycle)
 - [Resources & Links](./Resources)
   - [Presentations](./Resources#presentations)
