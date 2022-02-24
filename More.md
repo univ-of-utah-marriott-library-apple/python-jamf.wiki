@@ -6,7 +6,7 @@ For example, if you are a Jamf Cloud customer you can get a "sandbox" server tha
 
 ### Docker
 
-Using Docker Desktop on a Mac system, you can set up a Jamf Pro "sandbox" using `docker-compose`, and that you can quickly set up and teardown without additional server infrastructure.
+Using Docker Desktop on a Mac system, you can set up a Jamf Pro "sandbox" using `docker-compose`, and you can quickly set up and teardown without additional server infrastructure.
 
 <p align="center">
 <img src="https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/images/docker_mac_install.png" alt="Docker for Mac Jamf Pro Sandbox Server">
@@ -18,7 +18,7 @@ Or here is an in-depth presentation, [Docker for Beginners](https://stream.lib.u
 
 ## Virtual Environments
 
-If you want to test & experiement with `python-jamf` before promoting it to be installed into your system site directories, a virtual environment provides one option.
+If you want to test & experiment with `python-jamf` before promoting it to be installed into your system site directories, a virtual environment provides one option.
 
 The venv module provides support for creating lightweight “virtual environments” with their own site directories, optionally isolated from system site directories. Each virtual environment has its own Python binary (which matches the version of the binary that was used to create this environment) and can have its own independent set of installed Python packages in its site directories.
 
@@ -94,14 +94,25 @@ To verify its installed properly, enter the following command:
 
 ```bash
 % pip list
-
-ADD PIP LIST HERE
+Package            Version
+------------------ ----------------
+certifi            2021.10.8
+chardet            3.0.4
+idna               2.10
+importlib-metadata 4.11.1
+keyring            23.5.0
+pip                21.2.4
+python-jamf        0.7.3-2-gd517792
+requests           2.24.0
+setuptools         58.1.0
+urllib3            1.25.11
+zipp               3.7.0
 
 ```
 
 
-#### Configure Jamf Pro Credentals
-Next, to configure you Jamf Pro server credentials, enter the following command:
+#### Configure Jamf Pro Credentials
+Next, to configure your Jamf Pro server credentials, enter the following command:
 
 ```bash
 % conf-python-jamf
@@ -123,8 +134,9 @@ Next, to test the setup of `python-jamf` and your Jamf Pro server credentals & s
 
 ```
 
+For more details on usage, please see [Testing Installation with Python](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/Installing#testing-installation-with-python)
 
-#### Exit Virtual Ennvironment
+#### Exit Virtual Environment
 After you are done testing the `python-jamf` virtual environment, you can exit with the following command:
 
 ```bash
@@ -170,7 +182,8 @@ Here are some common errors and how to fix them:
 
 #### Which `python-jamf` is Python using?
 
-With Python having different locations where site-packages can be stored, it can be a difficult to make sure that it is using the correct version. Python-jamf is located in one of the site-package directories. To find the location we have to look at how Python uses site-packages. Python has a hierarchical list of directories it checks for the library.
+With Python having different locations where site-packages can be stored, it can be difficult to make sure that it is using the correct version. `python-jamf` is located in one of the site-package directories. To find the location we have to look at how Python uses site-packages. Python has a hierarchical list of directories it checks for the library.
+
 The list can be found by using Python's site command.
  ```bash
 python3 -m site
@@ -193,7 +206,7 @@ USER_SITE: '/Users/topher/Library/Python/3.8/lib/python/site-packages' (exists)
 ENABLE_USER_SITE: True
 
 ```
-The top directory in the list is the first place that Python tries to find the particular site-package. Perform a list on the directory and see if you find "jamf" or "python-jamf" there. "jamf" was the old name that was installed pre-0.4.0. Continue down the list until you have reached where pip has installed python-jamf for you.
+The top directory in the list is the first place that Python tries to find the particular site-package. Perform a list on the directory and see if you find `jamf` or `python-jamf` there. "jamf" was the old name that was installed pre-0.4.0. Continue down the list until you have reached where pip has installed `python-jamf` for you.
 
 To figure out where `pip` has installed `python-jamf` for you, use this command:
  ```bash
@@ -229,6 +242,6 @@ Please see the [Contribute page in the jctl wiki](https://github.com/univ-of-uta
 - Sam Forester
 - James Reynolds
 - Topher Nadauld
+- Richard Glaser
 - Tony Williams
 - O'Ryan Hampton
-- Richard Glaser
