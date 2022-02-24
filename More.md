@@ -78,34 +78,64 @@ And if you enter the following command you can get a list of packages installed 
 
 ```bash
 % pip list
-Package     Version
------------ --------
-pip         21.3.1
-setuptools  28.8.0
+Package    Version
+---------- -------
+pip        22.0.3
+setuptools 49.2.1
 
 ```
+
 #### Install `python-jamf`
 Next, to install `python-jamf` in your virtual environment, enter the following command:
+
 ```bash
 % pip3 install python-jamf
 
 ```
+
+For example...
+
+```bash
+% pip3 install python-jamf
+Collecting python-jamf
+  Using cached python_jamf-0.7.3-py3-none-any.whl (118 kB)
+Collecting requests>=2.24.0
+  Using cached requests-2.27.1-py2.py3-none-any.whl (63 kB)
+Collecting keyring>=23.0.0
+  Using cached keyring-23.5.0-py3-none-any.whl (33 kB)
+Collecting importlib-metadata>=3.6
+  Using cached importlib_metadata-4.11.1-py3-none-any.whl (17 kB)
+Collecting urllib3<1.27,>=1.21.1
+  Using cached urllib3-1.26.8-py2.py3-none-any.whl (138 kB)
+Collecting idna<4,>=2.5
+  Using cached idna-3.3-py3-none-any.whl (61 kB)
+Collecting charset-normalizer~=2.0.0
+  Using cached charset_normalizer-2.0.12-py3-none-any.whl (39 kB)
+Collecting certifi>=2017.4.17
+  Using cached certifi-2021.10.8-py2.py3-none-any.whl (149 kB)
+Collecting zipp>=0.5
+  Using cached zipp-3.7.0-py3-none-any.whl (5.3 kB)
+Installing collected packages: certifi, zipp, urllib3, idna, charset-normalizer, requests, importlib-metadata, keyring, python-jamf
+Successfully installed certifi-2021.10.8 charset-normalizer-2.0.12 idna-3.3 importlib-metadata-4.11.1 keyring-23.5.0 python-jamf-0.7.3 requests-2.27.1 urllib3-1.26.8 zipp-3.7.0
+
+```
+
 To verify its installed properly, enter the following command:
 
 ```bash
-% pip list
+% ppip list
 Package            Version
------------------- ----------------
+------------------ ---------
 certifi            2021.10.8
-chardet            3.0.4
-idna               2.10
+charset-normalizer 2.0.12
+idna               3.3
 importlib-metadata 4.11.1
 keyring            23.5.0
-pip                21.2.4
-python-jamf        0.7.3-2-gd517792
-requests           2.24.0
-setuptools         58.1.0
-urllib3            1.25.11
+pip                22.0.3
+python-jamf        0.7.3
+requests           2.27.1
+setuptools         49.2.1
+urllib3            1.26.8
 zipp               3.7.0
 
 ```
@@ -144,7 +174,7 @@ After you are done testing the `python-jamf` virtual environment, you can exit w
 
 ```
 
-If you want to start the `python-jamf` virtual environment in the future, enter the command:
+If you want to start the `python-jamf` virtual environment in the future, change directory to the location you store your virtual environments and then enter the command:
 
 ```bash
 % source python-jamf-env/bin/activate
@@ -194,15 +224,15 @@ This produces the list of site-package directories Python checks.
  ```bash
 % python3 -m site
 sys.path = [
-    '/Users/topher/Documents/GitHub/jctl',
+    '/Users/[UserAccountName]/Documents/GitHub/jctl',
     '/Library/Frameworks/Python.framework/Versions/3.8/lib/python38.zip',
     '/Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8',
     '/Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/lib-dynload',
-    '/Users/topher/Library/Python/3.8/lib/python/site-packages',
+    '/Users/[UserAccountName]/Library/Python/3.8/lib/python/site-packages',
     '/Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages',
 ]
-USER_BASE: '/Users/topher/Library/Python/3.8' (exists)
-USER_SITE: '/Users/topher/Library/Python/3.8/lib/python/site-packages' (exists)
+USER_BASE: '/Users/[UserAccountName]/Library/Python/3.8' (exists)
+USER_SITE: '/Users/[UserAccountName]/Library/Python/3.8/lib/python/site-packages' (exists)
 ENABLE_USER_SITE: True
 
 ```
@@ -217,15 +247,16 @@ In location it will display where PIP has installed `python-jamf``.
  ```bash
 % pip show python-jamf
 Name: python-jamf
-Version: 0.4.7
+Version: 0.6.9
 Summary: Python wrapper for Jamf Pro API
 Home-page: https://github.com/univ-of-utah-marriott-library-apple/python-jamf
 Author: The University of Utah
 Author-email: mlib-its-mac@lists.utah.edu
 License: UNKNOWN
-Location: /Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages
-Requires: requests
-Required-by:
+Location: /Users/[UserAccountName]/.local/lib/python3.8/site-packages
+Requires: keyring, requests
+Required-by: jctl
+
 ```
 By the time that you have reached the `pip` installed directory, the other `python-jamf` should have been discovered.
 
