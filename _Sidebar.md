@@ -25,6 +25,8 @@
   - [Categories](./Using-The-Api#categories)
 - [More](./More)
   - [Development Server](./More#development-server)
+  - [Docker](./More#Docker)
+  - [Virtual Environment](./More#virtual-evnvironment)
   - [Running Tests](./More#running-tests)
   - [Troubleshooting](./More#troubleshooting)
   - [Roadmap](./More#roadmap)
