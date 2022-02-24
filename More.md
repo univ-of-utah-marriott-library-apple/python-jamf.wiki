@@ -4,6 +4,119 @@ We "highly" recommend that you set up a Jamf Pro development server testing `pyt
 
 For example, if you are a Jamf Cloud customer you can get a "sandbox" server that you can experiment and test things before moving to production. Or for on-premise instances, you get a "sandbox" license that you can set up in your server infrastructure.
 
+### Virtual Environment
+
+The venv module provides support for creating lightweight “virtual environments” with their own site directories, optionally isolated from system site directories. Each virtual environment has its own Python binary (which matches the version of the binary that was used to create this environment) and can have its own independent set of installed Python packages in its site directories.
+
+#### Navigate to Virtual Environments Directory
+
+If you store your virtual environments in a specific location, navigate to that directory:
+
+ ```bash
+cd /path/to/virtual_environments
+
+```
+If not, you might consider creating a directory to manage & store virtual environments:
+
+ ```bash
+mkdir /path/to/virtual_environments
+
+```
+
+#### Create `python-jamf` Virtual Environment
+
+To create a virtual environment for `python-jamf` enter the following command:
+
+```bash
+% python3 -m venv python-jamf-env
+
+```
+
+This will create a virtual environment for you with the following files in the virtual environment directory `python-jamf-env`:
+
+ - bin
+ - include
+ - lib
+ - pyvenv.cfg
+
+####  Activate `python-jamf` Virtual Environment
+
+To activate the virtual environment, enter the following command:
+
+```bash
+% source python-jamf-env/bin/activate
+(python-jamf-env)
+
+```
+
+To verify your virtual environment is activated, you can enter the following command:
+
+```bash
+% which python
+/path/to/virtual_environments/python-jamf-env/bin/python
+
+```
+
+And you should get output that the python is within the `python-jamf-env` virtual environment directory.
+
+And if you enter the following command you can get a list of packages installed in the virtual environment.
+
+```bash
+% pip list
+Package     Version
+----------- --------
+pip         21.3.1
+setuptools  28.8.0
+
+```
+#### Install `python-jamf`
+Next, to install `python-jamf` in your virtual environment, enter the following command:
+```bash
+% pip3 install python-jamf
+
+```
+To verify its installed properly, enter the following command:
+
+```bash
+% pip list
+
+ADD PIP LIST HERE
+
+```
+
+
+#### Configure Jamf Pro Credentals
+Next, to configure you Jamf Pro server credentials, enter the following command:
+
+```bash
+% conf-python-jamf
+
+Hostname (don't forget https:// and :8443): https://jamf.example.edu:8443
+Username: [MyAPIUser]
+Password: [hidden]
+2021-11-19 21:11:15,100:     INFO: jamf.config.Config - save(): saving: /Users/[UserAccountName]/Library/Preferences/edu.utah.mlib.jamfutil.plist
+
+```
+
+
+#### Test the Connection
+Next, to test the setup of `python-jamf` and your Jamf Pro server credentals & settings, enter the following command:
+
+```bash
+% conf-python-jamf -t
+{'accounts': {'groups': None, 'users': {'user': {'id': '1', 'name': 'richard'}}}}
+
+```
+
+
+#### Exit Virtual Ennvironment
+After you are done testing the `python-jamf` virtual environment, you can exit with the following command:
+
+```bash
+% deactivate
+
+```
+
 ### Docker
 
 Using Docker Desktop on a Mac system, you can set up a Jamf Pro "sandbox" using `docker-compose`, and that you can quickly set up and teardown without additional server infrastructure.
