@@ -16,7 +16,7 @@ See the following GitHub repository [here](https://github.com/magnusviri/dockerf
 
 Or here is an in-depth presentation, [Docker for Beginners](https://stream.lib.utah.edu/index.php?c=details&id=13418) by James Reynolds at the University of Utah, MacAdmins meeting.
 
-### Virtual Environments
+## Virtual Environments
 
 If you want to test & experiement with `python-jamf` before promoting it to be installed into your system site directories, a virtual environment provides one option.
 
@@ -36,6 +36,7 @@ If not, you might consider creating a directory to manage & store virtual enviro
 mkdir /path/to/virtual_environments
 
 ```
+Then change to the directory noted above.
 
 #### Create `python-jamf` Virtual Environment
 
