@@ -4,7 +4,21 @@ We "highly" recommend that you set up a Jamf Pro development server testing `pyt
 
 For example, if you are a Jamf Cloud customer you can get a "sandbox" server that you can experiment and test things before moving to production. Or for on-premise instances, you get a "sandbox" license that you can set up in your server infrastructure.
 
+### Docker
+
+Using Docker Desktop on a Mac system, you can set up a Jamf Pro "sandbox" using `docker-compose`, and that you can quickly set up and teardown without additional server infrastructure.
+
+<p align="center">
+<img src="https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/images/docker_mac_install.png" alt="Docker for Mac Jamf Pro Sandbox Server">
+</p>
+
+See the following GitHub repository [here](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) for instructions on this process.
+
+Or here is an in-depth presentation, [Docker for Beginners](https://stream.lib.utah.edu/index.php?c=details&id=13418) by James Reynolds at the University of Utah, MacAdmins meeting.
+
 ### Virtual Environment
+
+If you want to test & experiement with `python-jamf` before promoting it to be installed into your system site directories, a virtual environment provides one option.
 
 The venv module provides support for creating lightweight “virtual environments” with their own site directories, optionally isolated from system site directories. Each virtual environment has its own Python binary (which matches the version of the binary that was used to create this environment) and can have its own independent set of installed Python packages in its site directories.
 
@@ -117,17 +131,6 @@ After you are done testing the `python-jamf` virtual environment, you can exit w
 
 ```
 
-### Docker
-
-Using Docker Desktop on a Mac system, you can set up a Jamf Pro "sandbox" using `docker-compose`, and that you can quickly set up and teardown without additional server infrastructure.
-
-<p align="center">
-<img src="https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/images/docker_mac_install.png" alt="Docker for Mac Jamf Pro Sandbox Server">
-</p>
-
-See the following GitHub repository [here](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) for instructions on this process.
-
-Or here is an in-depth presentation, [Docker for Beginners](https://stream.lib.utah.edu/index.php?c=details&id=13418) by James Reynolds at the University of Utah, MacAdmins meeting.
 
 ## Running Tests
 
