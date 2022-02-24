@@ -129,6 +129,8 @@ After you are done testing the `python-jamf` virtual environment, you can exit w
 ```bash
 % deactivate
 
+```
+
 If you want to start the `python-jamf` virtual environment in the future, enter the command:
 
 ```bash
@@ -137,7 +139,6 @@ If you want to start the `python-jamf` virtual environment in the future, enter 
 
 ```
 
-```
 
 
 ## Running Tests
