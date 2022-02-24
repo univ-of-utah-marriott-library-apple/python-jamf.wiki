@@ -26,7 +26,7 @@
 - [More](./More)
   - [Development Server](./More#development-server)
   - [Docker](./More#Docker)
-  - [Virtual Environment](./More#virtual-evnvironment)
+  - [Virtual Environments](./More#virtual-evnvironments)
   - [Running Tests](./More#running-tests)
   - [Troubleshooting](./More#troubleshooting)
   - [Roadmap](./More#roadmap)
