@@ -213,7 +213,7 @@ To figure out where `pip` has installed `python-jamf` for you, use this command:
 pip show python-jamf
 
 ```
-In location it will display where PIP has installed python-jamf.
+In location it will display where PIP has installed `python-jamf``.
  ```bash
 % pip show python-jamf
 Name: python-jamf
