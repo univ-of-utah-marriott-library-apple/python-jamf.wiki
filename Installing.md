@@ -219,7 +219,6 @@ This will look in the current folder for a file named "localhost.plist" and use 
 ```
 jctl -C /path/to/localhost.plist [SUBCOMMAND]
 ```
-
 ##### Production & Development Preferences
 
 For example, if you wanted to setup two preferences, one, for a development server and another for your production server you could do the following:
