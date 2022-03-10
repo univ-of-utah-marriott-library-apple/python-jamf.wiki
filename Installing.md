@@ -192,7 +192,7 @@ On macOS the settings are stored in ~/Library/Preferences/edu.utah.mlib.jamfutil
 
 #### Configure Help
 
-To get help & details about optional arguements that can be using with `conf-python-jamf` enter `-h` or `--help` arguement with the command.
+If you want addition help and/or details about optional arguements that can be used with `conf-python-jamf` enter `-h` or `--help` arguement with the command.
 
 ```bash
 % conf-python-jamf -h
