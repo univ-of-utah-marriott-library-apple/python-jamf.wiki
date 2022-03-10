@@ -190,6 +190,55 @@ Password: [hidden]
 
 On macOS the settings are stored in ~/Library/Preferences/edu.utah.mlib.jamfutil.plist. On Linux the settings are stored in ~/.edu.utah.mlib.jamfutil.plist.
 
+#### Configure Help
+
+To get help & details about optional arguements that can be using with `conf-python-jamf` enter `-h` or `--help` arguement with the command.
+
+```bash
+% conf-python-jamf -h
+usage: conf-python-jamf [-h] [-H HOSTNAME] [-u USER] [-p PASSWD] [-C PATH] [-P] [-t]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -H HOSTNAME, --hostname HOSTNAME
+                        specify hostname (default: prompt)
+  -u USER, --user USER  specify username (default: prompt)
+  -p PASSWD, --passwd PASSWD
+                        specify password (default: prompt)
+  -C PATH, --config PATH
+                        specify config file (default ~/Library/Preferences/edu.utah.mlib.jamfutil.plist)
+  -P, --print           print existing config profile (except password!)
+  -t, --test            Connect to the Jamf server using the config file
+```
+#### Custom Configuration Preferences
+
+You configure your server, username, and password with [conf-python-jamf](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/Installing#configure). If you create or copy the preferences to a different location, you can manually tell `jctl` to use the custom location with `-C`.
+
+This will look in the current folder for a file named "localhost.plist" and use the server and username stored in that file. It will use that server and username to look in the Keychain for the password.
+
+```
+jctl -C /path/to/localhost.plist [SUBCOMMAND]
+```
+
+##### Production & Development Preferences
+
+For example, if you wanted to setup two preferences, one, for a development server and another for your production server you could do the following:
+
+##### Define Default Preferences
+First, you should decide which server you want to setup as default and which server(s) you want setup as custom preference(s): like development, testing, production, etc., with your `jctl` setup.
+
+###### Create Custom Preference with Path
+Next, use the `-C` arguement with `conf-python-jamf` with path to custom preference location:
+
+Development Server Custom Preference
+```
+conf-python-jamf -C /path/to/custom-prefs/my.dev.server.plist
+```
+
+Production Server Custom Preference
+```
+conf-python-jamf -C /path/to/custom-prefs/my.prod.server.plist
+```
 ### Test the Connection
 
 ```bash
