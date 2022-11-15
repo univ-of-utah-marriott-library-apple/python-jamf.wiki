@@ -10,7 +10,7 @@ The `python-jamf` module also provides undocumented access to Jamf Admin functio
 
 [[images/python_jamf_workflow.png]]
 
-#### Supported Jamf Records
+### Supported Jamf Records
 
 Currently, the `python-jamf` module supports about 50 Jamf records like Buildings, Categories, Computers, OSXConfigurationProfiles, and Policies for example.
 
@@ -34,6 +34,16 @@ At JNUC 2016, Jamf announced the [Jamf Pro Universal API](https://www.jamf.com/d
 <p align="center">
 <img src="https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/images/unversial_api_under_construction.png" alt="Jamf Pro Universal API Under Construction">
 </p>
+
+### History
+
+Sometime between 2016 and 2020, Sam Forester started this project under direction of Richard Glaser at the University of Utah Marriott Library. Sam and James Reynolds talked about this problem and decided the easist way to automate Jamf Pro from the command line was to write a generic Jamf library that didn't require any code to manage endpoints. This idea stemmed from frustration with [python-jss](https://github.com/jssimporter/python-jss). The main issue was that every record required [a lot of code](https://github.com/jssimporter/python-jss/blob/feae1bd5534bc0b3b06a568fcb96b0c1bc950c40/jss/jssobjects.py#L1105) before anything could be done with it. So python-jamf was written with the goal of working with any record or data type without any extra code by simply converting each record into dictionaries and lists and just navigating them, kind of like how XPath can navigate XML.
+
+Sam created the "patch" project. It was focused on patch management, which was the main problem Richard was solving. It included installer package and patch management. It could assign packages to patch definition, update versions, and version release branching (i.e. development, testing, production).
+
+In 2020, Sam had moved on from the Marriott Library and stopped working on this project. James Reynolds, Topher Naduld, and Richard Glaser started to meet weekly in an effort to not let this project die. It had some good code in it, but a lot of it was tailored for the Marriott Library and didn't translate to other Jamf setups.
+
+By October, 2020, they split the code into two projects, `python-jamf` and `jctl`. They put an installer on [PyPi](https://pypi.org/project/python-jamf/) to support pip installation. Although they have taken breaks when the day jobs get busy, as of November, 2022, they are still meeting weekly to work on this project.
 
 ### Searching the Wiki
 
