@@ -22,6 +22,7 @@
   - [Updating Data](./Using-The-Api#updating-data)
   - [Deleting Data](./Using-The-Api#deleting-data)
   - [Updating Policies En Masse](./Using-The-Api#updating-policies)
+- [Working with Records](./Working-with-Records)
   - [Categories](./Using-The-Api#categories)
 - [More](./More)
   - [Development Server](./More#development-server)
