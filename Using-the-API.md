@@ -1,14 +1,14 @@
-## Using the API
-
 The `API` script interacts with Jamf using the get, post, put, and delete commands in combination with the API resources. To see all of your resources, go to the following URL on your server. https://example.com:8443/api
 
-#### Python Interpreter
+### Python Interpreter
+
 The `python-jamf` supported API's can be accessed with the Python interactive interpreter. The Python interpreter can be invoked by typing the command "python3" without any parameter followed by the "return" key at the shell prompt:
 
 ```bash
 python3
 ```
-#### Import Modules
+### Import Modules
+
 Python code in one module gains access to the code in another module by the process of importing it. For this example, we will import `pprint` to output data and `jamf` to access the supported API's.
 
 ```python
@@ -16,7 +16,8 @@ from pprint import pprint
 import jamf
 api = jamf.API()
 ```
-### Getting Data
+
+## Getting Data
 
 The `API` get method downloads the associated data from the Jamf Pro server. If you store it in a variable, it does not update itself. If you make changes on the server, you’ll need to run the `API` to get updated data.
 
@@ -38,7 +39,8 @@ pprint(api.get('policies'))
 pprint(api.get('scripts'))
 ```
 
-#### All Categories
+### All Categories
+
 Get all categories and work with the nested dictionaries
 
 ```python
@@ -48,7 +50,8 @@ print(f"first category: {category_names[0]}")
 pprint(category_names)
 ```
 
-#### Computer Management Information
+### Computer Management Information
+
 This example demonstrates using an id in the get request:
 
 ```python
@@ -58,7 +61,8 @@ pprint(api.get(f"computermanagement/id/{computers[0]['id']}"))
 pprint(api.get(f"computermanagement/id/{computers[0]['id']}/subset/general"))
 ```
 
-#### Computer Groups with Filtering
+### Computer Groups with Filtering
+
 Getting computer groups and filtering using list comprehension filtering.
 
 ```python
@@ -71,9 +75,10 @@ computergroupids = [i['id'] for i in computergroups]
 pprint(computergroupids)
 ```
 
-### Posting Data
+## Posting Data
 
-#### Creating Static Computer Group
+### Creating Static Computer Group
+
 When creating a new static computer group, the id in the url ("1") is ignored and the next available id is used. The name in the url ("ignored") is also ignored and the name in the data ("realname") is what is actually used with the static computer group.
 
 ```python
@@ -82,9 +87,10 @@ api.post("computergroups/id/1",json.loads( '{"computer_group": {"name": "test", 
 api.post("computergroups/name/ignored",json.loads( '{"computer_group": {"name": "realname", "is_smart": "false", "site": {"id": "-1", "name": "None"}, "criteria": {"size": "0"}, "computers": {"size": "0"}}}' ))
 ```
 
-### Updating Data
+## Updating Data
 
-#### Change Computer Group Realname
+### Change Computer Group Realname
+
 This changes the group "realname" created above to "new name".
 
 ```python
@@ -103,7 +109,7 @@ And this is how to change the computer group name using the id.
 api.put(f"computergroups/id/{newgroup[0]['id']}",json.loads( '{"computer_group": {"name": "newer name", "is_smart": "false", "site": {"id": "-1", "name": "None"}, "criteria": {"size": "0"}, "computers": {"size": "0"}}}' ))
 ```
 
-### Deleting Data
+## Deleting Data
 
 The following example deletes the two groups we just created above:
 
@@ -112,11 +118,12 @@ api.delete("computergroups/name/test")
 api.delete(f"computergroups/id/{newgroup[0]['id']}")
 ```
 
-### Updating Policies En Masse
+## Updating Policies En Masse
 
 This is where the real power of `python-jamf` comes in.
 
-#### Update Polices with Custom Triggers
+### Update Polices with Custom Triggers
+
 The following example searches all policies for the custom trigger "update_later" and replaces it with "update_now".
 
 ```python
@@ -137,7 +144,7 @@ for policy_hook in all_policies:
         print(f"Changed custom trigger from {custom_trigger} to update_now")
 ```
 
-#### Update Polices with Custom Triggers via File
+### Update Polices with Custom Triggers via File
 
 The next example prints out the code you'd need to enter into a `python3` interpreter to set the custom_triggers. Save the output of this script to a file, then edit the file with the custom triggers you want for each item. Delete the items you don't want to change.
 
@@ -166,36 +173,17 @@ for policy_hook in all_policies:
           f"api.put(\"policies/id/{policy_hook['id']}\", policy)\n\n")
 ```
 
-#### Create Custom Triggers Script
+### Create Custom Triggers Script
+
 Save the script named "custom_triggers_1.py" with the following commands:
 
 ```bash
 ./custom_triggers_1.py > custom_triggers_2.py
 chmod 755 custom_triggers_2.py
 ```
-#### Edit Custom Triggers Script
+
+### Edit Custom Triggers Script
+
 Then edit "custom_triggers_2.py" with the custom triggers you want (and remove what you don't want to modify).
 
 Then run "custom_triggers_2.py" script to make modifications.
-
-### Categories
-
-#### Output All Categories
-Here is an example of how to output all the categories from your Jamf Pro server:
-
-```python
-from jamf.category import Categories
-allcategories = Categories()
-allcategories.names()
-allcategories.ids()
-allcategories.categoryWithName("Utilities")
-allcategories.categoryWithId(141)
-
-for item in allcategories:
-    repr(item)
-
-category = Categories().find("Utilities")
-repr(category)
-category = Categories().find(141)
-repr(category)
-```
