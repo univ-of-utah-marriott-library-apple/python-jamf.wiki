@@ -1,4 +1,4 @@
-The `API` object has get, post, put, and delete methods. They interact with the Jamf Pro server using the get, post, put, and delete HTTP methods. The `API` methods return raw data stored as Python dictionaries, arrays, and strings. To see all of the Jamf API endpoints that you can work with, go to the following URL on your server. https://example.com:8443/api
+There are no limitations when working with the raw data. The `API` object has get, post, put, and delete methods. They interact with the Jamf Pro server using the get, post, put, and delete HTTP methods. The `API` methods return raw data stored as Python dictionaries, arrays, and strings. To see all of the Jamf API endpoints that you can work with, go to the following URL on your server. https://example.com:8443/api
 
 If you would like to try examples on this page, start a python REPL. You should know Python before trying these examples. If you don't know Python and you want to use python-jamf, please check out [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl).
 
