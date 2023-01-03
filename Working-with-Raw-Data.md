@@ -184,7 +184,3 @@ chmod 755 custom_triggers_2.py
 Then edit "custom_triggers_2.py" with the custom triggers you want (and remove what you don't want to modify).
 
 Then run "custom_triggers_2.py" script to make modifications.
-
-## More Examples
-
-If you would like to see more examples of working with raw data, please see the [api_test.py](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/blob/main/tests/api_test.py). If you are really brave, you can check out the [records classes](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/blob/main/jamf/records.py).
