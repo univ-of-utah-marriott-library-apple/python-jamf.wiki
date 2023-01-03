@@ -115,7 +115,7 @@ api.delete("computergroups/name/test")
 api.delete(f"computergroups/id/{newgroup[0]['id']}")
 ```
 
-## Updating Policies En Masse
+## Updating Data En Masse
 
 This is where the real power of `python-jamf` comes in.
 
