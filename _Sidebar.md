@@ -21,7 +21,7 @@
   - [Posting Data](./Working-with-Raw-Data#posting-data)
   - [Updating Data](./Working-with-Raw-Data#updating-data)
   - [Deleting Data](./Working-with-Raw-Data#deleting-data)
-  - [Updating Policies En Masse](./Working-with-Raw-Data#updating-policies)
+  - [Updating Policies En Masse](./Working-with-Raw-Data#updating-policies-en-masse)
 - [Working with Record Classes](./Working-with-Record-Classes)
   - [Categories](./Working-with-Record-Classes#categories)
 - [More](./More)
