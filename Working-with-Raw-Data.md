@@ -1,6 +1,6 @@
 The `API` object has get, post, put, and delete methods. They interact with the Jamf Pro server using the get, post, put, and delete HTTP methods. The `API` methods return raw data stored as Python dictionaries, arrays, and strings. To see all of the Jamf API endpoints that you can work with, go to the following URL on your server. https://example.com:8443/api
 
-If you would like to try examples on this page, start a python REPL. You should know Python before trying these examples. If you don't know Python and you want to use python-jamf, please check out (jctl)[https://github.com/univ-of-utah-marriott-library-apple/jctl].
+If you would like to try examples on this page, start a python REPL. You should know Python before trying these examples. If you don't know Python and you want to use python-jamf, please check out [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl).
 
 ```bash
 python3
@@ -184,3 +184,7 @@ chmod 755 custom_triggers_2.py
 Then edit "custom_triggers_2.py" with the custom triggers you want (and remove what you don't want to modify).
 
 Then run "custom_triggers_2.py" script to make modifications.
+
+## More Examples
+
+If you would like to see more examples of working with raw data, please see the [api_test.py](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/blob/main/tests/api_test.py). If you are really brave, you can check out the [records classes](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/blob/main/jamf/records.py).
