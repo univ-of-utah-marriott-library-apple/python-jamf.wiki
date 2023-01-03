@@ -1,8 +1,6 @@
-The `API` class interacts with Jamf using the get, post, put, and delete methods. You can work with the raw data using these methods. To see all of the data endpoints, go to the following URL on your server. https://example.com:8443/api
+The `API` object has get, post, put, and delete methods. They interact with the Jamf Pro server using the get, post, put, and delete HTTP methods. The `API` methods return raw data stored as Python dictionaries, arrays, and strings. To see all of the Jamf API endpoints that you can work with, go to the following URL on your server. https://example.com:8443/api
 
-## Example
-
-To get started using the raw data, start a python REPL.
+If you would like to try examples on this page, start a python REPL. You should know Python before trying these examples. If you don't know Python and you want to use python-jamf, please check out (jctl)[https://github.com/univ-of-utah-marriott-library-apple/jctl].
 
 ```bash
 python3
@@ -16,7 +14,9 @@ import jamf
 api = jamf.API()
 ```
 
-The api object is a singleton. So if you call `jamf.API()` over and over and it will always return the same object. The reason behind this is so that you can access the api and the cached data from any file. The downside of this is that you can not talk to multiple Jamf servers.
+The `API` class is a singleton. So if you call `jamf.API()` over and over and it will always return the same object. The reason behind this is so that you can access the api and any cached data from anywhere that imports the `jamf` module. However, the `API` class does not cache the data, the records class does. There might be room to improve this in the future (i.e. making the API not a singleton).
+
+The downside of the `API` class being a singleton is that you can not talk to multiple Jamf servers.
 
 ## Getting Data
 
@@ -40,7 +40,7 @@ pprint(api.get('policies'))
 pprint(api.get('scripts'))
 ```
 
-## All Categories
+### All Categories
 
 Get all categories and work with the nested dictionaries
 
@@ -51,7 +51,7 @@ print(f"first category: {category_names[0]}")
 pprint(category_names)
 ```
 
-## Computer Management Information
+### Computer Management Information
 
 This example demonstrates using an id in the get request:
 
@@ -62,7 +62,7 @@ pprint(api.get(f"computermanagement/id/{computers[0]['id']}"))
 pprint(api.get(f"computermanagement/id/{computers[0]['id']}/subset/general"))
 ```
 
-## Computer Groups with Filtering
+### Computer Groups with Filtering
 
 Getting computer groups and filtering using list comprehension filtering.
 
