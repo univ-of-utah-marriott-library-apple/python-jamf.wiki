@@ -1,15 +1,14 @@
-The `API` script interacts with Jamf using the get, post, put, and delete commands in combination with the API resources. To see all of your resources, go to the following URL on your server. https://example.com:8443/api
+The `API` class interacts with Jamf using the get, post, put, and delete methods. You can work with the raw data using these methods. To see all of the data endpoints, go to the following URL on your server. https://example.com:8443/api
 
-### Python Interpreter
+## Example
 
-The `python-jamf` supported API's can be accessed with the Python interactive interpreter. The Python interpreter can be invoked by typing the command "python3" without any parameter followed by the "return" key at the shell prompt:
+To get started using the raw data, start a python REPL.
 
 ```bash
 python3
 ```
-### Import Modules
 
-Python code in one module gains access to the code in another module by the process of importing it. For this example, we will import `pprint` to output data and `jamf` to access the supported API's.
+Import `pprint` and `jamf` and access the api object.
 
 ```python
 from pprint import pprint
@@ -17,9 +16,11 @@ import jamf
 api = jamf.API()
 ```
 
+The api object is a singleton. So if you call `jamf.API()` over and over and it will always return the same object. The reason behind this is so that you can access the api and the cached data from any file. The downside of this is that you can not talk to multiple Jamf servers.
+
 ## Getting Data
 
-The `API` get method downloads the associated data from the Jamf Pro server. If you store it in a variable, it does not update itself. If you make changes on the server, you’ll need to run the `API` to get updated data.
+The `API` get method downloads the associated data from the Jamf Pro server. If you store it in a variable, it does not update itself. If you make changes on the server, you’ll need to run the `API` get method again to get the updated data.
 
 Get any information from your Jamf Pro server using the classic `API` endpoints. This includes nested dictionaries.
 
@@ -39,7 +40,7 @@ pprint(api.get('policies'))
 pprint(api.get('scripts'))
 ```
 
-### All Categories
+## All Categories
 
 Get all categories and work with the nested dictionaries
 
@@ -50,7 +51,7 @@ print(f"first category: {category_names[0]}")
 pprint(category_names)
 ```
 
-### Computer Management Information
+## Computer Management Information
 
 This example demonstrates using an id in the get request:
 
@@ -61,7 +62,7 @@ pprint(api.get(f"computermanagement/id/{computers[0]['id']}"))
 pprint(api.get(f"computermanagement/id/{computers[0]['id']}/subset/general"))
 ```
 
-### Computer Groups with Filtering
+## Computer Groups with Filtering
 
 Getting computer groups and filtering using list comprehension filtering.
 
@@ -77,9 +78,7 @@ pprint(computergroupids)
 
 ## Posting Data
 
-### Creating Static Computer Group
-
-When creating a new static computer group, the id in the url ("1") is ignored and the next available id is used. The name in the url ("ignored") is also ignored and the name in the data ("realname") is what is actually used with the static computer group.
+When creating a new data, in this case a static computer group, the id in the url ("1") is ignored and the next available id is used. The name in the url ("ignored") is also ignored and the name in the data ("realname") is what is actually used with the static computer group.
 
 ```python
 import json
@@ -89,9 +88,7 @@ api.post("computergroups/name/ignored",json.loads( '{"computer_group": {"name": 
 
 ## Updating Data
 
-### Change Computer Group Realname
-
-This changes the group "realname" created above to "new name".
+The following code changes the group "realname" created in the example above to "new name".
 
 ```python
 import json
@@ -144,7 +141,7 @@ for policy_hook in all_policies:
         print(f"Changed custom trigger from {custom_trigger} to update_now")
 ```
 
-### Update Polices with Custom Triggers via File
+### Update Policies with Custom Triggers via File
 
 The next example prints out the code you'd need to enter into a `python3` interpreter to set the custom_triggers. Save the output of this script to a file, then edit the file with the custom triggers you want for each item. Delete the items you don't want to change.
 
