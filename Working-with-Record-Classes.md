@@ -11,15 +11,16 @@ Here is an example of working with the Categories record. Because this is plural
 ```python
 from jamf.records import Categories
 allcategories = Categories()
-allcategories.names()
-allcategories.ids()
 for item in allcategories:
     repr(item)
 ```
 
-The following methods return a list of records. This is a regular list class, not a Categories class.
+The following methods return a list of records. These are regular list classes, not Categories classes.
 
 ```python
+names = allcategories.names()
+ids = allcategories.ids()
+type(ids) # <class 'list'>
 cat_util = allcategories.recordsWithName("Utilities")
 cat_macos = allcategories.recordsWithRegex("[Mm]ac ?OS")
 type(cat_macos) # <class 'list'>
@@ -59,3 +60,7 @@ Data in record classes are cached. If it changes on the server, it must be updat
 ```python
 allcategories.refresh()
 ```
+
+## Extra stuff
+
+Most of the real work of `jctl` and `pkgctl` is in the Records class file. The purpose of that was so that it can be available to others, but it is in a rough state and needs some serious improvements. For example, the Computers and Computer classes have code that can print applications on the computers. But, like I said, it's seriously flawed and needs to be fixed.
