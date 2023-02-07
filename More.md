@@ -31,14 +31,13 @@ The pipenv module provides support for creating lightweight “virtual environme
 - Install Module & Requirements: `pipenv install python-jamf`
 - Activate the virtual environment: `pipenv shell`
 - On your Jamf Pro server create a Jamf Pro API User
-- Config: `conf-python-jamf`
-- Enter hostname, username, and password
-- Test: `conf-python-jamf -t`
 
 For more detailed information on the setup process on the quick setup [page](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/Installing#configure).
 
 #### Configure Jamf Pro Credentials
 Next, to configure your Jamf Pro server credentials, enter the following command:
+
+From inside the activated shell.
 
 ```bash
 % conf-python-jamf
@@ -49,16 +48,45 @@ Password: [hidden]
 2021-11-19 21:11:15,100:     INFO: jamf.config.Config - save(): saving: /Users/[UserAccountName]/Library/Preferences/edu.utah.mlib.jamfutil.plist
 
 ```
+From any command line and outside the activated shell.
+
+- First cd to the python-jamf Pipelock file location.
+`cd ./python-jamf`
+
+```bash
+% pipenv run conf-python-jamf
+
+Hostname (don't forget https:// and :8443): https://jamf.example.edu:8443
+Username: [MyAPIUser]
+Password: [hidden]
+2021-11-19 21:11:15,100:     INFO: jamf.config.Config - save(): saving: /Users/[UserAccountName]/Library/Preferences/edu.utah.mlib.jamfutil.plist
+
+
+```
 
 
 #### Test the Connection
 Next, to test the setup of `python-jamf` and your Jamf Pro server credentals & settings, enter the following command:
+
+From inside the activated shell.
 
 ```bash
 % conf-python-jamf -t
 {'accounts': {'groups': None, 'users': {'user': {'id': '1', 'name': 'richard'}}}}
 
 ```
+From any command line and outside the activated shell.
+
+First cd to the python-jamf Pipelock file location.
+`cd ./python-jamf`
+
+```bash
+% pipenv run conf-python-jamf -t
+{'accounts': {'groups': None, 'users': {'user': {'id': '1', 'name': 'richard'}}}}
+
+```
+
+
 
 For more details on usage, please see [Testing Installation with Python](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/Installing#testing-installation-with-python)
 
