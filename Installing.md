@@ -1,12 +1,19 @@
 ## Quick Start
 
-### Installing
+### Install
 
-```bash
-% sudo pip3 install python-jamf
-```
+To install Python-Jamf, we recommend using pipenv as it is a virtual environment with a self contained site directory.
+
+## Installing Python-Jamf
+
+- Make a folder for your Pipfile: `mkdir python-jamf ; cd python-jamf`
+- Install Module & Requirements: `pipenv install python-jamf`
+- Activate the virtual environment: `pipenv shell`
+
+## Configure the Jamf Server
 
 - On your Jamf Pro server create a Jamf Pro API User
+- Inside of the virtual environment shell
 - Configure: `conf-python-jamf`
 - Enter hostname, username, and password
 - Test: `conf-python-jamf -t`
@@ -16,15 +23,19 @@ For more details on the steps see below...
 
 ### Uninstalling
 
-```bash
-% sudo pip3 uninstall python-jamf
-```
+To uninstall Python Jamf from the virtual environment.
+
+- Exit the current session and allow the session to be saved.
+- Move to the folder that holds your Pipfile: `cd python-jamf`
+- Uninstall Module: `pipenv uninstall python-jamf`
+
+The virtual environment is now missing Python Jamf from the python libraries.
 
 ## Detailed Instructions
 
 ### Requirements
 
-Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, __macOS 12__, and __CentOS 7__. It probably works on lots of other operating systems.
+Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, __macOS 12__, __macOS 13__, and __CentOS 7__. It probably works on lots of other operating systems.
 
 [__Jamf Pro__](https://www.jamf.com/) is a commercial product. This project interacts with Jamf Pro and there's not much use for it without Jamf Pro. We are assuming you already have this all set up.
 
@@ -33,7 +44,7 @@ Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, __macO
 You can [download and install a python3 package](https://www.python.org/downloads/), or it is installed when you install [Anaconda](https://www.anaconda.com/), or you can use [Homebrew](https://brew.sh/). This is how you install it with Homebrew.
 
 ```bash
-brew install python3
+% brew install python3
 ```
 
 Make sure it works.
@@ -45,122 +56,120 @@ pip3 --version
 
 ### Install
 
-Install python-jamf.
+To install Python-Jamf, we recommend using pipenv. The pipenv module provides support for creating lightweight “virtual environments” with their own site directories, optionally isolated from system site directories. Each virtual environment has its own python binary. The binary matches the version of the binary that was used to create the virtual environment. The virtual environment can have its own independent set of installed Python packages in it's site directory.
+Python-Jamf can be installed outside of a virtual environment in the system python site directory as well.
+
+## Using pipenv to install Python-Jamf
 
 ```bash
-% sudo pip3 install python-jamf
+% sudo pip3 install pipenv
 ```
 
-pip will install python-jamf and its requirements. You'll see something like this.
+pip3 will install pipenv and its requirements. You'll see something like this.
 
 ```
-% sudo pip3 install python-jamf
-Collecting python-jamf
-  Downloading python_jamf-0.7.2-py3-none-any.whl (118 kB)
-     |████████████████████████████████| 118 kB 4.4 MB/s
-Collecting keyring>=23.0.0
-  Downloading keyring-23.2.1-py3-none-any.whl (33 kB)
-Collecting requests>=2.24.0
-  Downloading requests-2.26.0-py2.py3-none-any.whl (62 kB)
-     |████████████████████████████████| 62 kB 2.6 MB/s
-Collecting importlib-metadata>=3.6
-  Downloading importlib_metadata-4.8.2-py3-none-any.whl (17 kB)
-Collecting jeepney>=0.4.2
-  Downloading jeepney-0.7.1-py3-none-any.whl (54 kB)
-     |████████████████████████████████| 54 kB 8.3 MB/s
-Collecting SecretStorage>=3.2
-  Downloading SecretStorage-3.3.1-py3-none-any.whl (15 kB)
-Collecting zipp>=0.5
-  Downloading zipp-3.6.0-py3-none-any.whl (5.3 kB)
-Collecting urllib3<1.27,>=1.21.1
-  Downloading urllib3-1.26.7-py2.py3-none-any.whl (138 kB)
-     |████████████████████████████████| 138 kB 25.5 MB/s
-Collecting idna<4,>=2.5
-  Downloading idna-3.3-py3-none-any.whl (61 kB)
-     |████████████████████████████████| 61 kB 17.5 MB/s
-Collecting certifi>=2017.4.17
-  Downloading certifi-2021.10.8-py2.py3-none-any.whl (149 kB)
-     |████████████████████████████████| 149 kB 38.3 MB/s
-Collecting charset-normalizer~=2.0.0
-  Downloading charset_normalizer-2.0.7-py3-none-any.whl (38 kB)
-Collecting cryptography>=2.0
-  Downloading cryptography-35.0.0-cp36-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.manylinux_2_24_aarch64.whl (3.2 MB)
-     |████████████████████████████████| 3.2 MB 44.0 MB/s
-Collecting cffi>=1.12
-  Downloading cffi-1.15.0-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (448 kB)
-     |████████████████████████████████| 448 kB 10.5 MB/s
-Collecting pycparser
-  Downloading pycparser-2.21-py2.py3-none-any.whl (118 kB)
-     |████████████████████████████████| 118 kB 57.1 MB/s
-Installing collected packages: pycparser, cffi, zipp, jeepney, cryptography, urllib3, SecretStorage, importlib-metadata, idna, charset-normalizer, certifi, requests, keyring, python-jamf
-Successfully installed SecretStorage-3.3.1 certifi-2021.10.8 cffi-1.15.0 charset-normalizer-2.0.7 cryptography-35.0.0 idna-3.3 importlib-metadata-4.8.2 jeepney-0.7.1 keyring-23.2.1 pycparser-2.21 python-jamf-0.7.2 requests-2.26.0 urllib3-1.26.7 zipp-3.6.0
+% sudo pip3 install pipenv
+Collecting pipenv
+  Downloading pipenv-2023.2.18-py3-none-any.whl (2.9 MB)
+     |████████████████████████████████| 2.9 MB 3.5 MB/s 
+Collecting setuptools>=67.0.0
+  Downloading setuptools-67.4.0-py3-none-any.whl (1.1 MB)
+     |████████████████████████████████| 1.1 MB 15.9 MB/s 
+Collecting virtualenv>=20.17.1
+  Downloading virtualenv-20.19.0-py3-none-any.whl (8.7 MB)
+     |████████████████████████████████| 8.7 MB 15.3 MB/s 
+Requirement already satisfied: virtualenv-clone>=0.2.5 in /Users/cnadauld/Library/Python/3.9/lib/python/site-packages (from pipenv) (0.5.7)
+Requirement already satisfied: certifi in /Library/Python/3.9/site-packages (from pipenv) (2022.9.24)
+Requirement already satisfied: distlib<1,>=0.3.6 in /Users/cnadauld/Library/Python/3.9/lib/python/site-packages (from virtualenv>=20.17.1->pipenv) (0.3.6)
+Requirement already satisfied: platformdirs<4,>=2.4 in /Users/cnadauld/Library/Python/3.9/lib/python/site-packages (from virtualenv>=20.17.1->pipenv) (2.5.2)
+Requirement already satisfied: filelock<4,>=3.4.1 in /Users/cnadauld/Library/Python/3.9/lib/python/site-packages (from virtualenv>=20.17.1->pipenv) (3.8.0)
+Installing collected packages: virtualenv, setuptools, pipenv
+  Attempting uninstall: virtualenv
+    Found existing installation: virtualenv 20.16.5
+    Uninstalling virtualenv-20.16.5:
+      Successfully uninstalled virtualenv-20.16.5
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 58.0.4
+    Uninstalling setuptools-58.0.4:
+      Successfully uninstalled setuptools-58.0.4
+Successfully installed pipenv-2023.2.18 setuptools-67.4.0 virtualenv-20.19.0
 ```
+
+Pipenv uses a Pipfile to store the virtual environment. Create a folder that will store the Pipfile into.
+
+```bash
+% mkdir python-jamf ; cd python-jamf
+```
+Install Python-Jamf Module & Requirements.
+
+```bash
+% pipenv install python-jamf
+```
+
+```
+Creating a virtualenv for this project...
+Pipfile: /Users/cnadauld/Documents/GitHub/Virtual Enviroment/python-jamf_doc/Pipfile
+Using /usr/bin/python3 (3.9.6) to create virtualenv...
+⠋ Creating virtual environment...created virtual environment CPython3.9.6.final.0-64 in 664ms
+  creator CPython3macOsFramework(dest=/Users/cnadauld/.local/share/virtualenvs/python-jamf_doc-T7GJRPP9, clear=False, no_vcs_ignore=False, global=False)
+  seeder FromAppData(download=False, pip=bundle, setuptools=bundle, wheel=bundle, via=copy, app_data_dir=/Users/cnadauld/Library/Application Support/virtualenv)
+    added seed packages: pip==22.3.1, setuptools==66.1.1, wheel==0.38.4
+  activators BashActivator,CShellActivator,FishActivator,NushellActivator,PowerShellActivator,PythonActivator
+
+✔ Successfully created virtual environment!
+Virtualenv location: /Users/cnadauld/.local/share/virtualenvs/python-jamf_doc-T7GJRPP9
+Creating a Pipfile for this project...
+Installing python-jamf...
+Resolving python-jamf...
+Installing...
+Adding python-jamf to Pipfile's [packages] ...
+✔ Installation Succeeded
+Pipfile.lock not found, creating...
+Locking [packages] dependencies...
+Building requirements...
+Resolving dependencies...
+✔ Success!
+Locking [dev-packages] dependencies...
+Updated Pipfile.lock (9a19f7f193ae68c9a418a4b57ff03da4e11516eefe8d068a211895894d9808d0)!
+Installing dependencies from Pipfile.lock (9808d0)...
+To activate this project's virtualenv, run pipenv shell.
+Alternatively, run a command inside the virtualenv with pipenv run.
+```
+
+Activate the virtual enviroment
+
+```bash
+% pipenv shell
+```
+
+```
+Launching subshell in virtual environment...
+ . /Users/cnadauld/.local/share/virtualenvs/python-jamf_doc-T7GJRPP9/bin/activate                                                                                          
+cnadauld@GB-N6HN4NLXDQ python-jamf_doc %  . /Users/cnadauld/.local/share/virtualenvs/python-jamf_doc-T7GJRPP9/bin/activate
+```
+
+The virtual environment shell is now ready to be used. The virtual environment can be used via the activated shell or in any command line window by using the '% pipenv run' command.
 
 ### Uninstall
 
-```bash
-sudo pip3 uninstall python-jamf
-```
+To uninstall Python Jamf from the virtual environment.
 
-This will remove python-jamf.  It will look something like this.
+- Exit the current session and allow the session to be saved.
+- Move to the folder that holds your Pipfile: `cd python-jamf`
+- Upgrade Module & Requirements: `pipenv uninstall python-jamf`
+- Reactivate the virtual environment: `pipenv shell`
 
-```
-% sudo pip3 uninstall python-jamf
-Found existing installation: python-jamf 0.7.2
-Uninstalling python-jamf-0.7.2:
-  Would remove:
-    /usr/local/bin/conf-python-jamf
-    /usr/local/lib/python3.10/site-packages/jamf/*
-    /usr/local/lib/python3.10/site-packages/python_jamf-0.7.2.dist-info/*
-    /usr/local/lib/python3.10/site-packages/tests/*
-Proceed (Y/n)? y
-  Successfully uninstalled python-jamf-0.7.2
-```
-
-Enter "y" and `python-jamf` will be removed.
-
-If downloaded via other means you will have to find the package and delete it manually.
+The virtual environment is now missing Python Jamf from the python libraries.
 
 ### Upgrading
 
-Upgrading `python-jamf` is easy if you installed it via `pip`. `pip` is the **P**ackage **I**nstaller for **P**ython.
+When a new version of Python Jamf comes out it is simple to upgrade the virtual environment to the latest version.
 
-To upgrade `python-jamf` run the following command:
+- Exit the current session and allow the session to be saved.
+- Move to the folder that holds your Pipfile: `cd python-jamf`
+- Upgrade Module & Requirements: `pipenv update python-jamf`
+- Reactivate the virtual environment: `pipenv shell`
 
-```bash
-% sudo pip3 install --upgrade python-jamf
-```
-
-For example, it will look something like this:
-
-```
-% sudo pip3 install --upgrade python-jamf
-Requirement already satisfied: python-jamf in /opt/anaconda3/lib/python3.8/site-packages (0.7.3)
-Requirement already satisfied: requests>=2.24.0 in /opt/anaconda3/lib/python3.8/site-packages (from python-jamf) (2.25.1)
-Requirement already satisfied: keyring>=23.0.0 in /opt/anaconda3/lib/python3.8/site-packages (from python-jamf) (23.2.1)
-Requirement already satisfied: importlib-metadata>=3.6 in /opt/anaconda3/lib/python3.8/site-packages (from keyring>=23.0.0->python-jamf) (3.10.0)
-Requirement already satisfied: zipp>=0.5 in /opt/anaconda3/lib/python3.8/site-packages (from importlib-metadata>=3.6->keyring>=23.0.0->python-jamf) (3.4.1)
-Requirement already satisfied: idna<3,>=2.5 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (2.10)
-Requirement already satisfied: urllib3<1.27,>=1.21.1 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (1.26.4)
-Requirement already satisfied: certifi>=2017.4.17 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (2020.12.5)
-Requirement already satisfied: chardet<5,>=3.0.2 in /opt/anaconda3/lib/python3.8/site-packages (from requests>=2.24.0->python-jamf) (4.0.0)
-```
-
-### Version
-
-To display the version of `python-jamf` installed, run the following command:
-
-```bash
-jctl --version
-```
-
-For example, it will look something like this:
-
-```
-jctl --version
-jctl 1.1.15
-python_jamf 0.7.3 (0.6.9 required)
-```
 
 ### Create an API User
 
@@ -174,6 +183,7 @@ To use `python-jamf` you'll need to create a service account that will interact 
 
 Use `conf-python-jamf` to set `python-jamf` specific credentials. Or, if you already have ~/Library/Preferences/com.github.autopkg.plist configured, `python-jamf` will use those credentials. If you don't have that but /Library/Preferences/com.jamfsoftware.jamf.plist exists `python-jamf` will use that for the server and username and it will ask for a password. If you don't have either of those, `python-jamf` will ask for a password every time it runs unless you use `conf-python-jamf` to set `python-jamf` specific credentials.
 
+Make sure to run this command via the activated shell or with `% pipenv run`
 ```bash
 % conf-python-jamf
 ```
