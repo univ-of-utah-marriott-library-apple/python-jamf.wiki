@@ -39,19 +39,6 @@ Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, __macO
 
 [__Python3__](https://www.python.org/downloads/). This project does not work with the Python 2.7 that comes with macOS and we aren't going to support it. macOS does not come with python3 (and probably never will). You must install Python3. There are several ways to install it. We wrote a page on [install Python](./Installing-Python) because you might have issues.
 
-You can [download and install a python3 package](https://www.python.org/downloads/), or it is installed when you install [Anaconda](https://www.anaconda.com/), or you can use [Homebrew](https://brew.sh/). This is how you install it with Homebrew.
-
-```bash
-% brew install python3
-```
-
-Make sure it works.
-
-```bash
-python3
-pip3 --version
-```
-
 ### Install
 
 To install Python-Jamf, we recommend using pipenv. The pipenv module provides support for creating lightweight “virtual environments” with their own site directories, optionally isolated from system site directories. Each virtual environment has its own python binary. The binary matches the version of the binary that was used to create the virtual environment. The virtual environment can have its own independent set of installed Python packages in it's site directory.
