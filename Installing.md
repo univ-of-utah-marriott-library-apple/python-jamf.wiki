@@ -1,5 +1,7 @@
 ## Quick Start
 
+### Install
+
 We recommend using pipenv to install Python-Jamf as pipenv creates a virtual environment with a self contained site directory.
 
 ## Installing Python-Jamf
@@ -23,7 +25,7 @@ For more details on the steps see below...
 
 To uninstall Python Jamf from the virtual environment.
 
-- Exit the current session and allow the session to be saved.
+- Exit the current virtual environment session and allow the session to be saved.
 - Move to the folder that holds your Pipfile: `cd python-jamf`
 - Uninstall Module: `pipenv uninstall python-jamf`
 
@@ -37,7 +39,7 @@ Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, __macO
 
 [__Jamf Pro__](https://www.jamf.com/) is a commercial product. This project interacts with Jamf Pro and there's not much use for it without Jamf Pro. We are assuming you already have this all set up.
 
-[__Python3__](https://www.python.org/downloads/). This project does not work with the Python 2.7 that comes with macOS and we aren't going to support it. macOS does not come with python3 (and probably never will). You must install Python3. There are several ways to install it.
+[__Python3__](https://www.python.org/downloads/). This project does not work with the Python 2.7 that comes with macOS and we aren't going to support it. macOS does not come with python3 (and probably never will). You must install Python3. There are several ways to install it. We wrote a page on [install Python](./Installing-Python) because you might have issues.
 
 You can [download and install a python3 package](https://www.python.org/downloads/), or it is installed when you install [Anaconda](https://www.anaconda.com/), or you can use [Homebrew](https://brew.sh/). This is how you install it with Homebrew.
 
@@ -152,7 +154,7 @@ The virtual environment shell is now ready to be used. The virtual environment c
 
 To uninstall Python Jamf from the virtual environment.
 
-- Exit the current session and allow the session to be saved.
+- Exit the current virtual environment session and allow the session to be saved.
 - Move to the folder that holds your Pipfile: `cd python-jamf`
 - Upgrade Module & Requirements: `pipenv uninstall python-jamf`
 - Reactivate the virtual environment: `pipenv shell`
@@ -163,7 +165,7 @@ The virtual environment is now missing Python Jamf from the python libraries.
 
 When a new version of Python Jamf comes out it is simple to upgrade the virtual environment to the latest version.
 
-- Exit the current session and allow the session to be saved.
+- Exit the current virtual environment session and allow the session to be saved.
 - Move to the folder that holds your Pipfile: `cd python-jamf`
 - Upgrade Module & Requirements: `pipenv update python-jamf`
 - Reactivate the virtual environment: `pipenv shell`
