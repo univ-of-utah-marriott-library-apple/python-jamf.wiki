@@ -1,7 +1,5 @@
 ## Quick Start
 
-### Install
-
 We recommend using pipenv to install Python-Jamf as pipenv creates a virtual environment with a self contained site directory.
 
 ## Installing Python-Jamf
