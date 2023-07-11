@@ -1,0 +1,1 @@
+Here, we aim to compile a list of frequently asked questions (FAQs) regarding `python-jamf`. This section will provide answers and information to address some of the common queries you may have about this tool.

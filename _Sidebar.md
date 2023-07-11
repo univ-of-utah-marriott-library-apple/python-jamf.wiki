@@ -25,6 +25,7 @@
 - [Working with Record Classes](./Working-with-Record-Classes)
   - [Plural Record Classes](./Working-with-Record-Classes#plural-record-classes)
   - [Singular Record Classes](./Working-with-Record-Classes#singular-record-classes)
+- [FAQs](./FAQs)
 - [More](./More)
   - [Development Server](./More#development-server)
   - [Docker](./More#Docker)
