@@ -2,7 +2,7 @@ Here, we aim to compile a list of frequently asked questions (FAQs) regarding `p
 
 ## How do I find which version of `python-jamf` I am using?
 
-To obtain the version of python-jamf installed, execute the following command:
+To obtain the version of `python-jamf` installed, execute the following command:
 
 `jctl --version
 `
