@@ -24,7 +24,7 @@ Since `python-jamf` is a Python library and doesn't have a dedicated man page or
 
 `python-jamf` is a Python library and can support 
 
-`python-jamf` is a specific Python library that provides a set of tools and functions for interacting with Jamf Pro, a popular device management platform for Apple devices. With` python-jamf`, developers can automate and streamline administrative tasks related to managing Apple devices, such as macOS and iOS devices, within an organization.
+`python-jamf` is a specific Python library that provides a set of tools and functions for interacting with Jamf Pro, a popular device management platform for Apple devices. With` python-jamf`, MacAdmins (or developers) can automate and streamline administrative tasks related to managing Apple devices, such as macOS and iOS devices, within an organization.
 
 Python includes a logging module in its standard library, which offers a versatile framework for generating log messages within Python programs. However, due to prioritization and constraints in terms of time and resources, we have not dedicated efforts to support logging with `python-jamf` so far.
 
