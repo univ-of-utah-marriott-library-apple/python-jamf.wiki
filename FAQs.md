@@ -15,3 +15,7 @@ python_jamf 0.8.3 (0.8.3 required)
 ```
 
 This command will display the version of `python-jamf` along with any relevant information, such as the required version for proper functionality.
+
+## How do I find out all the `python-jamf` available options?
+
+Since `python-jamf` is a Python library and doesn't have a dedicated man page or help documentation, you can refer to its project's official website or GitHub repository for information on the available options and functionality. The documentation should provide detailed explanations, usage examples, and descriptions of the various features and methods provided by the `python-jamf` library.
