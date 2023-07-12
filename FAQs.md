@@ -19,3 +19,13 @@ This command will display the version of `python-jamf` along with any relevant i
 ## How do I find out all the `python-jamf` available options?
 
 Since `python-jamf` is a Python library and doesn't have a dedicated man page or help documentation, you can refer to its project's official website or GitHub repository for information on the available options and functionality. The documentation should provide detailed explanations, usage examples, and descriptions of the various features and methods provided by the `python-jamf` library.
+
+## Where are the logs?
+
+`python-jamf` is a Python library and can support 
+
+`python-jamf` is a specific Python library that provides a set of tools and functions for interacting with Jamf Pro, a popular device management platform for Apple devices. With` python-jamf`, developers can automate and streamline administrative tasks related to managing Apple devices, such as macOS and iOS devices, within an organization.
+
+Python includes a logging module in its standard library, which offers a versatile framework for generating log messages within Python programs. However, due to prioritization and constraints in terms of time and resources, we have not dedicated efforts to support logging with `python-jamf` so far.
+
+If you consider this feature to be crucial, please submit an issue on the GitHub repository. We will make an attempt to address this functionality in the future.
