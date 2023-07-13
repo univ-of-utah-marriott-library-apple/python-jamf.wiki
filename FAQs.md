@@ -87,23 +87,54 @@ Installing Python on macOS can be confusing, but here are some key points to kee
 See the [Installing Python](./Installing-Python) wiki page for more details.
 
 #### `pipenv`
-To install `jctl`, it is recommended to use `pipenv`, which creates a virtual environment with a self-contained site directory containing Python and `python-jamf`. 
+To install `python-jamf`, it is recommended to use `pipenv`, which creates a virtual environment with a self-contained site directory containing Python and `python-jamf`. 
 
 `pipenv` is a package management tool used for creating and managing Python virtual environments and handling project dependencies. It combines the functionality of `pip` (the package installer) and `virtualenv` (a tool for creating isolated Python environments).
 
-Here are the steps to install and configure `jctl`:
+Here are the steps to install and configure `python-jamf`:
 
 #####  Create a folder for your pipfile
-Run `mkdir jctl ; cd jctl` to create and navigate to the folder.
+Run `mkdir python-jamf ; cd python-jamf` to create and navigate to the folder.
 
 ##### Install the module and requirements
-Execute `pipenv install jctl` to install `jctl` and its dependencies.
+Execute `pipenv install python-jamf` to install `python-jamf` and its dependencies.
 
 ##### Activate the virtual environment
-Activate the virtual environment by running `pipenv shell`. This will ensure that you are using the installed `jctl` within the virtual environment.
+Activate the virtual environment by running `pipenv shell`. This will ensure that you are using the installed `python-jamf` within the virtual environment.
 
 ##### Configure the Jamf Server
 Create a Jamf Pro API User on your Jamf Pro server. Inside the virtual environment shell, run `conf-python-jamf` to configure the connection to the Jamf Pro server. Enter the hostname, username, and password as prompted.
 
 ##### Test the configuration
  After configuration, you can test the connection to the Jamf Pro server by running `conf-python-jamf -t`. If the configuration is successful, you should see a response similar to `{'accounts': {'groups': None, 'users': {'user': {'id': '1', 'name': 'MY_NAME'}}}}`.
+
+ ### Can I install `python-jamf` with Installer Package?
+
+Currently, it is not possible to install `python-jamf` and `jctl` using an installer package. We recommend using `pipenv` for the installation process instead. It's worth noting that `python-jamf` and `jctl` are primarily intended for MacAdmin systems or servers rather than widespread deployment across multiple Mac devices, making installer packages less necessary. Our team has not prioritized the development of installer packages for these tools at this time.
+
+An Apple installer package, commonly known as a `.pkg` file, is a file format used on macOS for software installation. It is a container that includes all the necessary files, scripts, and metadata required to install an application or package on a macOS system. And is a poplular installation method used by Apple, 3rd party developers and MacAdmins.
+
+If you consider this feature to be crucial, please submit an issue on the GitHub repository. We will make an attempt to address this functionality in the future.
+
+### How can I upgrade `python-jamf`?
+
+To upgrade `python-jamf` to the latest version within your virtual environment, you can follow these steps:
+
+ - Exit the current virtual environment session and ensure that the session is saved.
+ - Navigate to the folder containing your `pipfile` by using the command: `cd python-jamf`
+ - Upgrade the `python-jamf` module and its requirements by executing the command: `pipenv update python-jamf`
+ - Reactivate the virtual environment by running: `pipenv shell`
+
+These steps will upgrade `python-jamf` to the latest version and ensure that your virtual environment is using the updated version.
+
+
+### How to uninstall `python-jamf`?
+
+To uninstall `python-jamf` from your virtual environment, you can follow these steps:
+
+ - Exit the current virtual environment session and ensure that the session is saved.
+ - Navigate to the folder containing your `pipfile` by using the command: `cd python-jamf`
+ - Uninstall the `python-jamf` module by executing the command: `pipenv uninstall python-jamf`
+ - Similarly, uninstall `jctl` by running: `pipenv uninstall jctl`
+
+After completing these steps, the `python-jamf` and `jctl` modules will be removed from the Python libraries within your virtual environment.
