@@ -2,7 +2,7 @@
 
 We recommend using pipenv to install Python-Jamf as pipenv creates a virtual environment with a self contained site directory.
 
-## Installing Python-Jamf
+## Installing `python-jamf`
 
 - Make a folder for your Pipfile: `mkdir python-jamf ; cd python-jamf`
 - Install Module & Requirements: `pipenv install python-jamf`
@@ -41,10 +41,10 @@ Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, __macO
 
 ### Install
 
-To install Python-Jamf, we recommend using pipenv. The pipenv module provides support for creating lightweight “virtual environments” with their own site directories, optionally isolated from system site directories. Each virtual environment has its own python binary. The binary matches the version of the binary that was used to create the virtual environment. The virtual environment can have its own independent set of installed Python packages in it's site directory.
-Python-Jamf can be installed outside of a virtual environment in the system python site directory as well.
+To install `python-jamf`, we recommend using pipenv. The pipenv module provides support for creating lightweight “virtual environments” with their own site directories, optionally isolated from system site directories. Each virtual environment has its own python binary. The binary matches the version of the binary that was used to create the virtual environment. The virtual environment can have its own independent set of installed Python packages in it's site directory.
+`python-jamf` can be installed outside of a virtual environment in the system python site directory as well.
 
-## Using pipenv to install Python-Jamf
+## Using pipenv to install `python-jamf`
 
 ```bash
 % sudo pip3 install pipenv
@@ -137,7 +137,7 @@ The virtual environment shell is now ready to be used. The virtual environment c
 
 ### Uninstall
 
-To uninstall Python Jamf from the virtual environment.
+To uninstall `python-jamf` from the virtual environment.
 
 - Exit the current virtual environment session and allow the session to be saved.
 - Move to the folder that holds your Pipfile: `cd python-jamf`
