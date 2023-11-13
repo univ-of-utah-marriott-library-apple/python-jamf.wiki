@@ -1,3 +1,6 @@
+# Deprecated - Notice
+Note, this wiki page is deprecated, as we have moved to the `python-jamf` and `jctl` projects to used the [jps-api-wrapper](https://gitlab.com/cvtc/appleatcvtc/jps-api-wrapper) for records interaction. With `jps-api-wrapper` you can quickly retrieve information on devices, software, and other assets managed by Jamf Pro. Additionally, you can perform various actions such as sending MDM commands to computers and devices
+
 There are no limitations when working with the raw data. The `API` object has get, post, put, and delete methods. They interact with the Jamf Pro server using the get, post, put, and delete HTTP methods. The `API` methods return raw data stored as Python dictionaries, arrays, and strings. To see all of the Jamf API endpoints that you can work with, go to the following URL on your server. https://example.com:8443/api
 
 If you would like to try examples on this page, start a python REPL. You should know Python before trying these examples. If you don't know Python and you want to use python-jamf, please check out [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl).
@@ -10,7 +13,7 @@ Import `pprint` and `jamf` and access the api object.
 
 ```python
 from pprint import pprint
-import jamf
+import python-jamf
 api = jamf.API()
 ```
 
@@ -126,7 +129,7 @@ The following example searches all policies for the custom trigger "update_later
 ```python
 #!/usr/bin/env python3
 
-import jamf
+import python-jamf
 
 api = jamf.API()
 all_policies = api.get('policies')['policies']['policy']
@@ -148,7 +151,7 @@ The next example prints out the code you'd need to enter into a `python3` interp
 ```python
 #!/usr/bin/env python3
 
-import jamf
+import python-jamf
 
 api = jamf.API()
 all_policies = api.get('policies')['policies']['policy']
