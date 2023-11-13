@@ -1,5 +1,5 @@
 # Deprecated - Attention
-Please be advised that this wiki page is deprecated. We have transitioned to the `python-jamf` and `jctl` projects, relying on the [jps-api-wrapper](https://gitlab.com/cvtc/appleatcvtc/jps-api-wrapper) project for records interaction. Using `jps-api-wrapper`, you can efficiently obtain information about devices, software, and other assets managed by Jamf Pro. Moreover, you can execute various actions, including sending MDM commands to computers and devices.
+Please be advised that this wiki page is deprecated. We have transitioned `python-jamf` and `jctl` to the [jps-api-wrapper](https://gitlab.com/cvtc/appleatcvtc/jps-api-wrapper) project for records interaction. Using `jps-api-wrapper`, you can efficiently obtain information about devices, software, and other assets managed by Jamf Pro. Moreover, you can execute various actions, including sending MDM commands to computers and devices.
 
 The information on the following wiki page will be retained for historical purposes.
 
