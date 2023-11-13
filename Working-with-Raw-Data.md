@@ -1,9 +1,9 @@
 # Deprecated - Notice
 Note, this wiki page is deprecated, as we have moved to the `python-jamf` and `jctl` projects to to depend on the [jps-api-wrapper](https://gitlab.com/cvtc/appleatcvtc/jps-api-wrapper) project for records interaction. With `jps-api-wrapper` you can quickly retrieve information on devices, software, and other assets managed by Jamf Pro. Additionally, you can perform various actions such as sending MDM commands to computers and devices.
 
-## Working with Raw Data
-
 The below wiki page, will be left, for historical purposes.
+
+## Working with Raw Data
 
 There are no limitations when working with the raw data. The `API` object has get, post, put, and delete methods. They interact with the Jamf Pro server using the get, post, put, and delete HTTP methods. The `API` methods return raw data stored as Python dictionaries, arrays, and strings. To see all of the Jamf API endpoints that you can work with, go to the following URL on your server. https://example.com:8443/api
 
