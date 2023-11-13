@@ -56,6 +56,9 @@ However, there were plans to integrate support for the Jamf Pro Universal API in
 
 `python-jamf` is a Python library specifically designed for accessing the Jamf Pro Classic API. It enables programmatic access to data on a Jamf Pro server, allowing integrations with external utilities and systems. The library provides a class that directly maps to the API, handling URL requests, authentication, and conversion between XML/JSON and Python dictionaries/lists. With `python-jamf`, users have transparent access to the underlying API functionality and can easily work with the data and methods it provides.
 
+####  `python-jamf` API Deprecation Notice
+Note, that we have transitioned to the `python-jamf` and `jctl` projects to rely on the [jps-api-wrapper](https://gitlab.com/cvtc/appleatcvtc/jps-api-wrapper) project for records interaction via `XML` or `JSON`. We have kept the `python-jamf` API code in the project to allow others to continue using it if needed, but we plan on removing it at a future date.
+
 ### `jctl`
 
 `jctl` is a command line tool that allows users to perform CRUD operations on a Jamf Pro or Jamf Cloud server. It provides automation capabilities for repetitive tasks and offers additional options not found in the web GUI. `jctl` is closely tied to `python-jamf`, which is a Python library specifically designed for the Jamf Pro Classic API and serves as the primary driver for `jctl`.
