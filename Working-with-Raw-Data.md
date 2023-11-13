@@ -1,13 +1,13 @@
-# Deprecated - Notice
-Note, this wiki page is deprecated, as we have moved to the `python-jamf` and `jctl` projects to to depend on the [jps-api-wrapper](https://gitlab.com/cvtc/appleatcvtc/jps-api-wrapper) project for records interaction. With `jps-api-wrapper` you can quickly retrieve information on devices, software, and other assets managed by Jamf Pro. Additionally, you can perform various actions such as sending MDM commands to computers and devices.
+# Deprecated - Attention
+Please be advised that this wiki page is deprecated. We have transitioned to the `python-jamf` and `jctl` projects, relying on the [jps-api-wrapper](https://gitlab.com/cvtc/appleatcvtc/jps-api-wrapper) project for records interaction. Using `jps-api-wrapper`, you can efficiently obtain information about devices, software, and other assets managed by Jamf Pro. Moreover, you can execute various actions, including sending MDM commands to computers and devices.
 
-The below wiki page, will be left, for historical purposes.
+The information on the following wiki page will be retained for historical purposes.
 
 ## Working with Raw Data
 
 There are no limitations when working with the raw data. The `API` object has get, post, put, and delete methods. They interact with the Jamf Pro server using the get, post, put, and delete HTTP methods. The `API` methods return raw data stored as Python dictionaries, arrays, and strings. To see all of the Jamf API endpoints that you can work with, go to the following URL on your server. https://example.com:8443/api
 
-If you would like to try examples on this page, start a python REPL. You should know Python before trying these examples. If you don't know Python and you want to use python-jamf, please check out [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl).
+If you would like to try examples on this page, start a python REPL. You should know Python before trying these examples. If you don't know Python and you want to use jamf, please check out [jctl](https://github.com/univ-of-utah-marriott-library-apple/jctl).
 
 ```bash
 python3
@@ -17,7 +17,7 @@ Import `pprint` and `jamf` and access the api object.
 
 ```python
 from pprint import pprint
-import python-jamf
+import jamf
 api = jamf.API()
 ```
 
@@ -124,7 +124,7 @@ api.delete(f"computergroups/id/{newgroup[0]['id']}")
 
 ## Updating Data En Masse
 
-This is where the real power of `python-jamf` comes in.
+This is where the real power of `jamf` comes in.
 
 ### Update Polices with Custom Triggers
 
@@ -133,7 +133,7 @@ The following example searches all policies for the custom trigger "update_later
 ```python
 #!/usr/bin/env python3
 
-import python-jamf
+import jamf
 
 api = jamf.API()
 all_policies = api.get('policies')['policies']['policy']
@@ -155,7 +155,7 @@ The next example prints out the code you'd need to enter into a `python3` interp
 ```python
 #!/usr/bin/env python3
 
-import python-jamf
+import jamf
 
 api = jamf.API()
 all_policies = api.get('policies')['policies']['policy']
