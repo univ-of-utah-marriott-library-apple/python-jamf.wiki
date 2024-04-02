@@ -1,11 +1,11 @@
 ## Quick Start
 
-We recommend using pipenv to install Python-Jamf as pipenv creates a virtual environment with a self contained site directory.
+We recommend using pipenv to install `python_jamf` as pipenv creates a virtual environment with a self-contained site directory.
 
 ## Installing `python-jamf`
 
-- Make a folder for your Pipfile: `mkdir python-jamf ; cd python-jamf`
-- Install Module & Requirements: `pipenv install python-jamf`
+- Make a folder for your Pipfile: `mkdir python_jamf ; cd python_jamf`
+- Install Module & Requirements: `pipenv install python_jamf`
 - Activate the virtual environment: `pipenv shell`
 
 ## Configure the Jamf Server
@@ -13,7 +13,7 @@ We recommend using pipenv to install Python-Jamf as pipenv creates a virtual env
 - On your Jamf Pro server create a Jamf Pro API User
 - Inside of the virtual environment shell
 - Configure: `conf-python-jamf`
-- Enter hostname, username, and password
+- Enter the hostname, username, and password
 - Test: `conf-python-jamf -t`
 - You should see something like `{'accounts': {'groups': None, 'users': {'user': {'id': '1', 'name': 'james'}}}}`
 
@@ -24,10 +24,10 @@ For more details on the steps see below...
 To uninstall Python Jamf from the virtual environment.
 
 - Exit the current virtual environment session and allow the session to be saved.
-- Move to the folder that holds your Pipfile: `cd python-jamf`
-- Uninstall Module: `pipenv uninstall python-jamf`
+- Move to the folder that holds your Pipfile: `cd python_jamf`
+- Uninstall Module: `pipenv uninstall python_jamf`
 
-The virtual environment is now missing Python Jamf from the python libraries.
+The virtual environment is now missing Python Jamf from the Python libraries.
 
 ## Detailed Instructions
 
@@ -35,16 +35,16 @@ The virtual environment is now missing Python Jamf from the python libraries.
 
 Tested operating systems: __macOS 10.14__, __macOS 10.15__, __macOS 11__, __macOS 12__, __macOS 13__, and __CentOS 7__. It probably works on lots of other operating systems.
 
-[__Jamf Pro__](https://www.jamf.com/) is a commercial product. This project interacts with Jamf Pro and there's not much use for it without Jamf Pro. We are assuming you already have this all set up.
+[__Jamf Pro__](https://www.jamf.com/) is a commercial product. This project interacts with Jamf Pro and there's not much use for it without Jamf Pro. We are assuming you already have this all setup.
 
 [__Python3__](https://www.python.org/downloads/). This project does not work with the Python 2.7 that comes with macOS and we aren't going to support it. macOS does not come with python3 (and probably never will). You must install Python3. There are several ways to install it. We wrote a page on [install Python](./Installing-Python) because you might have issues.
 
 ### Install
 
-To install `python-jamf`, we recommend using pipenv. The pipenv module provides support for creating lightweight “virtual environments” with their own site directories, optionally isolated from system site directories. Each virtual environment has its own python binary. The binary matches the version of the binary that was used to create the virtual environment. The virtual environment can have its own independent set of installed Python packages in it's site directory.
-`python-jamf` can be installed outside of a virtual environment in the system python site directory as well.
+To install `python_jamf`, we recommend using pipenv. The pipenv module provides support for creating lightweight “virtual environments” with their own site directories, optionally isolated from system site directories. Each virtual environment has its own Python binary. The binary matches the version of the binary that was used to create the virtual environment. The virtual environment can have its own independent set of installed Python packages in its site directory.
+`python_jamf` can be installed outside of a virtual environment in the system python site directory as well.
 
-## Using pipenv to install `python-jamf`
+## Using pipenv to install `python_jamf`
 
 ```bash
 % sudo pip3 install pipenv
@@ -80,15 +80,15 @@ Installing collected packages: virtualenv, setuptools, pipenv
 Successfully installed pipenv-2023.2.18 setuptools-67.4.0 virtualenv-20.19.0
 ```
 
-Pipenv uses a Pipfile to store the virtual environment. Create a folder that will store the Pipfile into.
+Pipenv uses a Pipfile to store the virtual environment. Create a folder that will store the Pipfile.
 
 ```bash
-% mkdir python-jamf ; cd python-jamf
+% mkdir python-jamf ; cd python_jamf
 ```
 Install Python-Jamf Module & Requirements.
 
 ```bash
-% pipenv install python-jamf
+% pipenv install python_jamf
 ```
 
 ```
@@ -121,7 +121,7 @@ To activate this project's virtualenv, run pipenv shell.
 Alternatively, run a command inside the virtualenv with pipenv run.
 ```
 
-Activate the virtual enviroment
+Activate the virtual environment
 
 ```bash
 % pipenv shell
@@ -137,11 +137,11 @@ The virtual environment shell is now ready to be used. The virtual environment c
 
 ### Uninstall
 
-To uninstall `python-jamf` from the virtual environment.
+To uninstall `python_jamf` from the virtual environment.
 
 - Exit the current virtual environment session and allow the session to be saved.
-- Move to the folder that holds your Pipfile: `cd python-jamf`
-- Upgrade Module & Requirements: `pipenv uninstall python-jamf`
+- Move to the folder that holds your Pipfile: `cd python_jamf`
+- Upgrade Module & Requirements: `pipenv uninstall python_jamf`
 - Reactivate the virtual environment: `pipenv shell`
 
 The virtual environment is now missing Python Jamf from the python libraries.
@@ -151,14 +151,14 @@ The virtual environment is now missing Python Jamf from the python libraries.
 When a new version of Python Jamf comes out it is simple to upgrade the virtual environment to the latest version.
 
 - Exit the current virtual environment session and allow the session to be saved.
-- Move to the folder that holds your Pipfile: `cd python-jamf`
-- Upgrade Module & Requirements: `pipenv update python-jamf`
+- Move to the folder that holds your Pipfile: `cd python_jamf`
+- Upgrade Module & Requirements: `pipenv update python_jamf`
 - Reactivate the virtual environment: `pipenv shell`
 
 
 ### Create an API User
 
-To use `python-jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user name that describes its purpose, something like `python-jamf` or `jctl`, which you can do in the Jamf Pro administrative web interface located at:
+To use `python_jamf` you'll need to create a service account that will interact with the Jamf Pro API. It is recommended to create a user name that describes its purpose, something like `python_jamf` or `jctl`, which you can do in the Jamf Pro administrative web interface located at:
 
 **Settings > System Settings > Jamf Pro User Accounts and Groups**
 
@@ -166,14 +166,14 @@ To use `python-jamf` you'll need to create a service account that will interact 
 
 ### Configure
 
-Use `conf-python-jamf` to set `python-jamf` specific credentials. Or, if you already have ~/Library/Preferences/com.github.autopkg.plist configured, `python-jamf` will use those credentials. If you don't have that but /Library/Preferences/com.jamfsoftware.jamf.plist exists `python-jamf` will use that for the server and username and it will ask for a password. If you don't have either of those, `python-jamf` will ask for a password every time it runs unless you use `conf-python-jamf` to set `python-jamf` specific credentials.
+Use `conf-python-jamf` to set `python_jamf` specific credentials. Or, if you already have ~/Library/Preferences/com.github.autopkg.plist configured, `python-jamf` will use those credentials. If you don't have that but /Library/Preferences/com.jamfsoftware.jamf.plist exists `python_jamf` will use that for the server and username and it will ask for a password. If you don't have either of those, `python_jamf` will ask for a password every time it runs unless you use `conf-python-jamf` to set `python_jamf` specific credentials.
 
 Make sure to run this command via the activated shell or with `% pipenv run`
 ```bash
 % conf-python-jamf
 ```
 
-Enter hostname, username, and password.
+Enter the hostname, username, and password.
 
 ```bash
 % conf-python-jamf
@@ -220,12 +220,12 @@ jctl -C /path/to/localhost.plist [SUBCOMMAND]
 ```
 ##### Production & Development Preferences
 
-For example, if you wanted to setup two preferences, one, for a development server and another for your production server you could do the following:
+For example, if you wanted to set two preferences, one, for a development server and another for your production server you could do the following:
 
 ##### Define Default Preferences
-First, you should decide which server you want to setup as default and which server(s) you want setup as custom preference(s): like development, testing, production, etc., with your `jctl` setup.
+First, you should decide which server you want to set up as default and which server(s) you want set up as custom preference(s): like development, testing, production, etc., with your `jctl` setup.
 
-You can setup Jamf Pro on localhost if you want use Docker for testing of a development server setup, see the [Docker documentation](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/More#Docker) for more details.
+You can setup Jamf Pro on localhost if you want to use Docker for testing a development server setup, see the [Docker documentation](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/wiki/More#Docker) for more details.
 
 
 ###### Create Custom Preference with Path
@@ -271,7 +271,7 @@ If you are using [the containerized Jamf Pro server](https://github.com/magnusvi
 
 ### Keychain Support via keyring
 
-To improve credential security we use the Python `keyring` library. This provides an easy way to access the system `keyring` service from python. The keyring uses the macOS Keychain or Linux KWallet.
+To improve credential security we use the Python `keyring` library. This provides an easy way to access the system `keyring` service from Python. The keyring uses the macOS Keychain or Linux KWallet.
 
 Keychain and KWallet are encrypted files that securely stores your account names and  passwords for applications, servers, websites, and confidential information such as credit card numbers or bank account PIN numbers. `conf-python-jamf` will securely store your Jamf Pro server URL, API user account name, and password in either the macOS Keychain or Linux KWallet.
 
@@ -287,20 +287,20 @@ defaults write com.github.autopkg API_PASSWORD apiPass
 
 ## Testing Installation with Python
 
-To test the installation with python, first, start a Python REPL interpreter.
+To test the installation with Python, first, start a Python REPL interpreter.
 
 ```bash
 python3
 ```
 
-Create an api with the following command:
+Create an API with the following command:
 
 ```python
 import python-jamf
 api = jamf.API()
 ```
 
-If you haven't configured `python-jamf` yet, it will ask for credentials.
+If you haven't configured `python_jamf` yet, it will ask for credentials.
 
 ```
 Hostname (don't forget https:// and :8443): https://jamf.example.com:8443
@@ -330,7 +330,7 @@ pprint(api.get('policies'))
 pprint(api.get('categories'))
 ```
 
-Using `python-jamf` can view everything available at the following url on your jamf server.
+Using `python_jamf` can view everything available at the following url on your jamf server.
 
 https://jamf.example.com:8443/api/
 
