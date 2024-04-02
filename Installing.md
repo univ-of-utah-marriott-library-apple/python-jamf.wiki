@@ -2,7 +2,7 @@
 
 We recommend using pipenv to install `python_jamf` as pipenv creates a virtual environment with a self-contained site directory.
 
-## Installing `python-jamf`
+## Installing `python_jamf`
 
 - Make a folder for your Pipfile: `mkdir python_jamf ; cd python_jamf`
 - Install Module & Requirements: `pipenv install python_jamf`
@@ -83,9 +83,9 @@ Successfully installed pipenv-2023.2.18 setuptools-67.4.0 virtualenv-20.19.0
 Pipenv uses a Pipfile to store the virtual environment. Create a folder that will store the Pipfile.
 
 ```bash
-% mkdir python-jamf ; cd python_jamf
+% mkdir python_jamf ; cd python_jamf
 ```
-Install Python-Jamf Module & Requirements.
+Install PythonJamf Module & Requirements.
 
 ```bash
 % pipenv install python_jamf
@@ -107,7 +107,7 @@ Creating a Pipfile for this project...
 Installing python-jamf...
 Resolving python-jamf...
 Installing...
-Adding python-jamf to Pipfile's [packages] ...
+Adding python_jamf to Pipfile's [packages] ...
 ✔ Installation Succeeded
 Pipfile.lock not found, creating...
 Locking [packages] dependencies...
