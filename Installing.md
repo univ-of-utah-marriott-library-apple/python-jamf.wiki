@@ -296,7 +296,7 @@ python3
 Create an API with the following command:
 
 ```python
-import python-jamf
+import python_jamf
 api = jamf.API()
 ```
 
