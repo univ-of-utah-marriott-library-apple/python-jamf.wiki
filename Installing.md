@@ -104,8 +104,8 @@ Using /usr/bin/python3 (3.9.6) to create virtualenv...
 ✔ Successfully created virtual environment!
 Virtualenv location: /Users/cnadauld/.local/share/virtualenvs/python-jamf_doc-T7GJRPP9
 Creating a Pipfile for this project...
-Installing python-jamf...
-Resolving python-jamf...
+Installing python_jamf...
+Resolving python_jamf...
 Installing...
 Adding python_jamf to Pipfile's [packages] ...
 ✔ Installation Succeeded
@@ -166,7 +166,7 @@ To use `python_jamf` you'll need to create a service account that will interact 
 
 ### Configure
 
-Use `conf-python-jamf` to set `python_jamf` specific credentials. Or, if you already have ~/Library/Preferences/com.github.autopkg.plist configured, `python-jamf` will use those credentials. If you don't have that but /Library/Preferences/com.jamfsoftware.jamf.plist exists `python_jamf` will use that for the server and username and it will ask for a password. If you don't have either of those, `python_jamf` will ask for a password every time it runs unless you use `conf-python-jamf` to set `python_jamf` specific credentials.
+Use `conf-python-jamf` to set `python_jamf` specific credentials. Or, if you already have ~/Library/Preferences/com.github.autopkg.plist configured, `python_jamf` will use those credentials. If you don't have that but /Library/Preferences/com.jamfsoftware.jamf.plist exists `python_jamf` will use that for the server and username and it will ask for a password. If you don't have either of those, `python_jamf` will ask for a password every time it runs unless you use `conf-python-jamf` to set `python_jamf` specific credentials.
 
 Make sure to run this command via the activated shell or with `% pipenv run`
 ```bash
@@ -267,7 +267,7 @@ If your server is incorrect you'll see this.
 HTTPConnectionPool(host='jamfpro', port=8443): Max retries exceeded with url: /JSSResource/accounts (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0xffff905c9e10>: Failed to establish a new connection: [Errno 111] Connection refused'))
 ```
 
-If you are using [the containerized Jamf Pro server](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) then the server setting is "http://jamfpro" unless you're also running `python-jamf` inside of a container. If you're running `python-jamf` inside of one of the containers in this project the server is "http://jamfpro:8080".
+If you are using [the containerized Jamf Pro server](https://github.com/magnusviri/dockerfiles/tree/main/jamfpro) then the server setting is "http://jamfpro" unless you're also running `python_jamf` inside of a container. If you're running `python_jamf` inside of one of the containers in this project the server is "http://jamfpro:8080".
 
 ### Keychain Support via keyring
 
@@ -334,7 +334,7 @@ Using `python_jamf` can view everything available at the following url on your j
 
 https://jamf.example.com:8443/api/
 
-Note, `jctl` is limited by certain record types, `python-jamf` is not.
+Note, `jctl` is limited by certain record types, `python_jamf` is not.
 
 ### jctl
 
