@@ -16,7 +16,7 @@ Currently, the `python-jamf` module supports about 38 Jamf records like Building
 
 Each record is a Python object, but they are generic. Objects do not have member variables for Jamf data. All Jamf Pro data is stored as a Python dictionary that is accessed with the data() method. Lists of records are not the same as a record. Early in the project, this was not the case.
 
-To see all records supported, for now, it is best to look at the __all__ variable at the top of the [records.py](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/blob/main/python_jamf/records.py) file.
+To see all supported records, for now, it is best to look at the \_\_all\_\_ variable at the top of the [records.py](https://github.com/univ-of-utah-marriott-library-apple/python-jamf/blob/main/python_jamf/records.py) file.
 
 ### Design Decisions
 
